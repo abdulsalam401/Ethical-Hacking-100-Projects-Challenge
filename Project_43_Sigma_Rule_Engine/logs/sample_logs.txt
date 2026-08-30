@@ -1,0 +1,11 @@
+2024-01-15 10:00:01 EventID=4625 User=john SourceIP=192.168.1.100 Status=0xc000006d
+2024-01-15 10:00:15 EventID=4625 User=john SourceIP=192.168.1.100 Status=0xc000006d
+2024-01-15 10:00:30 EventID=4625 User=john SourceIP=192.168.1.100 Status=0xc000006d
+2024-01-15 10:00:45 EventID=4625 User=john SourceIP=192.168.1.100 Status=0xc000006d
+2024-01-15 10:01:00 EventID=4625 User=john SourceIP=192.168.1.100 Status=0xc000006d
+2024-01-15 10:01:15 EventID=4625 User=john SourceIP=192.168.1.100 Status=0xc000006d
+2024-01-15 10:01:30 EventID=4625 User=john SourceIP=192.168.1.100 Status=0xc000006d
+2024-01-15 10:02:00 EventID=4624 User=john SourceIP=192.168.1.100 Status=0
+2024-01-15 10:05:00 EventID=4104 User=admin ScriptBlock="-e JABlAG4AYwBvAGQAZQBkAEMAbwBtAG0AYQBuAGQA"
+2024-01-15 10:06:00 EventID=4104 User=admin ScriptBlock="Invoke-Expression -Command 'Get-Process'"
+2024-01-15 10:07:00 EventID=4656 User=admin ObjectType=Process ProcessName=lsass.exe AccessMask=0x1410

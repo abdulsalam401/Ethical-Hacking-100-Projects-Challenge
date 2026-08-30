@@ -96,6 +96,8 @@ Each project focuses on real cybersecurity concepts such as:
 42. [Project 39: Network Traffic Analyzer](./Project_39_Network_Trafic_Analyzer)
 43. [Project 40: YARA Rule Engine](./Project_40_YARA_Rule_Engine_Malware_Signature_Scanner)
 44. [Project 41: CVE Exploit Database](./Project_41_CVE_Exploit_Database)
+45. [Project 42: Web Cache Poisoning Scanner](./Project_42_Web_Cache_Poisoning_Scanner)
+46. [Project 43: SIEM Detection Rules — Sigma Rule Engine](./Project_43_Sigma_Rule_Engine)
 
 ---
 

@@ -1,0 +1,33 @@
+title: Suspicious PowerShell Command
+id: 002
+status: test
+description: Detects suspicious PowerShell command patterns
+author: Security Analyst
+date: 2024-01-15
+logsource:
+  product: windows
+  service: powershell
+detection:
+  selection:
+    EventID: 4104
+    ScriptBlockText:
+      - "-e"
+      - "-EncodedCommand"
+      - "-nop"
+      - "-w hidden"
+      - "Invoke-Expression"
+      - "IEX"
+  condition: selection
+level: high
+tags:
+  - attack.t1059.001
+  - attack.execution
+falsepositives:
+  - Legitimate administrative scripts
+  - Approved automation tools
+mitre:
+  tactic: Execution
+  technique: PowerShell
+  technique_id: T1059.001
+references:
+  - https://attack.mitre.org/techniques/T1059/001/

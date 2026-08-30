@@ -1,0 +1,28 @@
+title: Failed Login Attempts
+id: 001
+status: test
+description: Detects multiple failed login attempts
+author: Security Analyst
+date: 2024-01-15
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4625
+    Status: 0xc000006d
+  timeframe: 5m
+  condition: selection | count() > 5
+level: medium
+tags:
+  - attack.t1110
+  - attack.credential_access
+falsepositives:
+  - Users mistyping passwords
+  - Automated systems
+mitre:
+  tactic: Credential Access
+  technique: Brute Force
+  technique_id: T1110
+references:
+  - https://attack.mitre.org/techniques/T1110/

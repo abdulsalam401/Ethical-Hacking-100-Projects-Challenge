@@ -1,0 +1,23 @@
+title: LSASS Process Access
+id: 003
+status: test
+description: Detects access to LSASS process for credential dumping
+author: Security Analyst
+date: 2024-01-15
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4656
+    ObjectType: "Process"
+    ProcessName: "lsass.exe"
+  condition: selection
+level: critical
+tags:
+  - attack.t1003.001
+  - attack.credential_access
+mitre:
+  tactic: Credential Access
+  technique: LSASS Memory
+  technique_id: T1003.001
