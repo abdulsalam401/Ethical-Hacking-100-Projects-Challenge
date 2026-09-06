@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Progress-44%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
+  <img src="https://img.shields.io/badge/Progress-49%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
 </p>
 
 <p align="center"><b>Hands-on cybersecurity projects for practical ethical hacking and defensive security learning.</b></p>
@@ -98,6 +98,9 @@ Each project focuses on real cybersecurity concepts such as:
 44. [Project 41: CVE Exploit Database](./Project_41_CVE_Exploit_Database)
 45. [Project 42: Web Cache Poisoning Scanner](./Project_42_Web_Cache_Poisoning_Scanner)
 46. [Project 43: SIEM Detection Rules — Sigma Rule Engine](./Project_43_Sigma_Rule_Engine)
+47. [Project 44: Threat Hunting Dashboard](./Project_44_Threat_Hunting_Dashboard)
+48. [Project 45: Malware Traffic Analysis — C2 Pattern Detection](./Project_45_Malware_Traffic_Analysis)
+49. [Project 46: Phishing Campaign Detector](./Project_46_Phishing_Campaign_Detector)
 
 ---
 
@@ -124,7 +127,7 @@ Activate:
 ### 3) Install Common Dependencies
 
 ```bash
-pip install scapy cryptography requests paramiko dnslib web3 psutil colorama pyperclip beautifulsoup4 flask pycryptodome pillow pefile pyelftools
+pip install scapy cryptography requests paramiko dnslib web3 psutil colorama pyperclip beautifulsoup4 flask pycryptodome pillow pefile pyelftools pandas rich pyyaml email-validator
 ```
 
 ---

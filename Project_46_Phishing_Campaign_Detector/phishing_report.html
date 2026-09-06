@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing Detection Report</title>
+    <style>
+        body {font-family:'Segoe UI',sans-serif;background:#1a1a2e;color:#e0e0e0;padding:20px;}
+        .container {max-width:1200px;margin:0 auto;}
+        .header {background:linear-gradient(135deg,#16213e,#0f3460);padding:30px;border-radius:10px;margin-bottom:20px;}
+        .header h1 {color:#00d4ff;}
+        .header .warning {color:#ff4444;font-weight:bold;}
+        .section {background:#2d2d44;padding:20px;border-radius:10px;margin:15px 0;}
+        .section h2 {color:#00d4ff;border-bottom:1px solid #3d3d5a;padding-bottom:10px;}
+        .stat-box {display:inline-block;background:#1a1a3e;padding:15px;border-radius:8px;margin:5px;min-width:150px;text-align:center;}
+        .stat-box .value {font-size:24px;font-weight:bold;color:#00d4ff;}
+        .stat-box .label {color:#888;font-size:12px;}
+        .email {background:#2d2d44;padding:15px;margin:10px 0;border-radius:8px;border-left:4px solid #ffa500;}
+        .email.critical {border-color:#ff0040;}
+        .email.high {border-color:#ff4444;}
+        .email.medium {border-color:#ffa500;}
+        .email.low {border-color:#4a90d9;}
+        .email .subject {color:#00d4ff;font-weight:bold;}
+        .email .from {color:#ccc;}
+        .email .sev {font-weight:bold;}
+        .sev-critical {color:#ff0040;}
+        .sev-high {color:#ff4444;}
+        .sev-medium {color:#ffa500;}
+        .sev-low {color:#4a90d9;}
+        .email .indicators {font-size:12px;color:#888;}
+        .email .score {font-size:18px;font-weight:bold;}
+        .defense {background:#0f3460;padding:15px;border-radius:8px;margin-top:20px;}
+        .defense h3 {color:#00d4ff;}
+        .defense td {color:#ccc;padding:5px;}
+        .table {width:100%;border-collapse:collapse;}
+        .table th {color:#00d4ff;text-align:left;padding:10px;border-bottom:1px solid #3d3d5a;}
+        .table td {padding:10px;border-bottom:1px solid #2d2d44;}
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🎣 Phishing Detection Report</h1>
+        <p class="warning">⚠️ EDUCATIONAL USE ONLY ⚠️</p>
+        <p>Generated: 2026-09-05 22:18:07</p>
+        <p>Total Emails Analyzed: 3</p>
+    </div>
+
+    <div class="section">
+        <h2>📊 Summary</h2>
+        <div>
+            <div class="stat-box"><div class="value">3</div><div class="label">Emails Analyzed</div></div>
+            <div class="stat-box"><div class="value">1</div><div class="label">Critical</div></div>
+            <div class="stat-box"><div class="value">1</div><div class="label">High</div></div>
+            <div class="stat-box"><div class="value">0</div><div class="label">Medium</div></div>
+            <div class="stat-box"><div class="value">1</div><div class="label">Low</div></div>
+            <div class="stat-box"><div class="value">40.0</div><div class="label">Avg Score</div></div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📋 Analysis Results</h2>
+        <table class="table">
+            <tr>
+                <th>From</th>
+                <th>Subject</th>
+                <th>Score</th>
+                <th>Severity</th>
+                <th>Indicators</th>
+            </tr>
+            <tr>
+                <td style="font-size:12px;">support@paypal.com</td>
+                <td style="font-size:12px;">Your PayPal account statement</td>
+                <td style="font-weight:bold;color:#4a90d9;">0</td>
+                <td><span style="color:#4a90d9;font-weight:bold;">LOW</span></td>
+                <td style="font-size:11px;color:#888;"></td>
+            </tr>
+            <tr>
+                <td style="font-size:12px;">security@paypa1-secure.com</td>
+                <td style="font-size:12px;">URGENT: Security Alert - Your Account Ha</td>
+                <td style="font-weight:bold;color:#ff4444;">50</td>
+                <td><span style="color:#ff4444;font-weight:bold;">HIGH</span></td>
+                <td style="font-size:11px;color:#888;">SPF failure, DKIM failure, DMARC failure</td>
+            </tr>
+            <tr>
+                <td style="font-size:12px;">billing@amaz0n-secure.top</td>
+                <td style="font-size:12px;">IMPORTANT: Your Amazon Prime Membership </td>
+                <td style="font-weight:bold;color:#ff0040;">70</td>
+                <td><span style="color:#ff0040;font-weight:bold;">CRITICAL</span></td>
+                <td style="font-size:11px;color:#888;">Suspicious sender domain (typosquatting), SPF failure, DKIM failure</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>📧 Detailed Findings</h2>
+        <div class="email low">
+            <div>
+                <span class="subject">📧 Your PayPal account statement</span>
+                <span class="score" style="color:#ffa500;">0/100</span>
+                <span class="sev sev-low">[LOW]</span>
+            </div>
+            <div class="from">From: support@paypal.com | To: user@example.com</div>
+            <div style="font-size:12px;color:#888;">SPF: PASS | DKIM: PASS | DMARC: PASS</div>
+            <div style="margin-top:5px;font-size:12px;color:#666;">File: legitimate_paypal.eml</div>
+        </div>
+        <div class="email high">
+            <div>
+                <span class="subject">📧 URGENT: Security Alert - Your Account Has Been Compromised</span>
+                <span class="score" style="color:#ff0040;">50/100</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div class="from">From: security@paypa1-secure.com | To: user@example.com</div>
+            <div style="font-size:12px;color:#888;">SPF: FAIL | DKIM: FAIL | DMARC: FAIL</div>
+            <div class="indicators"><strong>Indicators:</strong> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>SPF failure</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>DKIM failure</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>DMARC failure</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>Suspicious URL domain: paypa1-secure-verify.tk</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>Multiple urgency keywords detected (7)</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>Reply-To differs from From address</span></div><div class="indicators"><strong>URLs:</strong> <span style='font-size:11px;'>https://paypa1-secure-verify.tk/account/verify?use...</span></div>
+            <div style="margin-top:5px;font-size:12px;color:#666;">File: phishing_paypal.eml</div>
+        </div>
+        <div class="email critical">
+            <div>
+                <span class="subject">📧 IMPORTANT: Your Amazon Prime Membership Will Be Cancelled</span>
+                <span class="score" style="color:#ff0040;">70/100</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div class="from">From: billing@amaz0n-secure.top | To: user@example.com</div>
+            <div style="font-size:12px;color:#888;">SPF: FAIL | DKIM: FAIL | DMARC: FAIL</div>
+            <div class="indicators"><strong>Indicators:</strong> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>Suspicious sender domain (typosquatting)</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>SPF failure</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>DKIM failure</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>DMARC failure</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>Suspicious URL domain: amaz0n-prime-update.ga</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>Multiple urgency keywords detected (3)</span> <span style='background:#1a1a3e;padding:2px 8px;border-radius:4px;'>Reply-To differs from From address</span></div><div class="indicators"><strong>URLs:</strong> <span style='font-size:11px;'>https://amaz0n-prime-update.ga/update-payment...</span></div>
+            <div style="margin-top:5px;font-size:12px;color:#666;">File: phishing_amazon.eml</div>
+        </div>
+    </div>
+
+    <div class="section defense">
+        <h3>🛡️ Defenses Against Phishing</h3>
+        <table>
+            <tr><th>Defense</th><th>Description</th></tr>
+            <tr><td>Email Authentication</td><td>SPF, DKIM, DMARC</td></tr>
+            <tr><td>Security Awareness Training</td><td>Train users to identify phishing</td></tr>
+            <tr><td>Email Filtering</td><td>Filter malicious emails</td></tr>
+            <tr><td>Multi-Factor Authentication</td><td>MFA prevents credential theft</td></tr>
+            <tr><td>URL Filtering</td><td>Block malicious links</td></tr>
+            <tr><td>Attachment Scanning</td><td>Scan attachments for malware</td></tr>
+        </table>
+    </div>
+
+    <div style="text-align:center;color:#666;margin-top:30px;font-size:12px;">
+        <p>Generated by Phishing Detector | 100 Ethical Hacking Projects</p>
+        <p>⚠️ For Educational Purposes Only ⚠️</p>
+    </div>
+</div>
+</body>
+</html>

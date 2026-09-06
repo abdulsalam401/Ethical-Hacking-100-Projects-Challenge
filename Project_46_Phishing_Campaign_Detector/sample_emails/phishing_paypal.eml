@@ -1,0 +1,28 @@
+From: security@paypa1-secure.com
+To: user@example.com
+Subject: URGENT: Security Alert - Your Account Has Been Compromised
+Date: Mon, 15 Jan 2024 10:00:00 +0000
+Return-Path: <security@paypa1-secure.com>
+Reply-To: <security-verify@paypa1-secure.com>
+Authentication-Results: spf=fail smtp.mailfrom=paypa1-secure.com; dkim=fail header.d=paypa1-secure.com; dmarc=fail
+
+Dear Valued Customer,
+
+⚠️ URGENT SECURITY ALERT ⚠️
+
+We have detected suspicious activity on your PayPal account.
+Unauthorized login attempts were detected from an unknown IP address.
+
+To prevent your account from being locked, you must verify your identity immediately.
+
+Click the link below to verify your account:
+https://paypa1-secure-verify.tk/account/verify?user=user@example.com
+
+If you do not verify within 24 hours, your account will be permanently suspended.
+
+Download the attached verification form and fill it out.
+[attachment: verification_form.exe]
+
+This is an automated security message. Please do not reply.
+
+PayPal Security Team

@@ -1,0 +1,17 @@
+From: support@paypal.com
+To: user@example.com
+Subject: Your PayPal account statement
+Date: Mon, 15 Jan 2024 10:00:00 +0000
+Return-Path: <support@paypal.com>
+Authentication-Results: spf=pass smtp.mailfrom=paypal.com; dkim=pass header.d=paypal.com; dmarc=pass
+
+Dear User,
+
+Your monthly PayPal account statement is now available.
+
+You can view your statement by logging into your PayPal account.
+
+Thank you for using PayPal.
+
+Best regards,
+PayPal Team

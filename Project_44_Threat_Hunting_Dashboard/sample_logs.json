@@ -1,0 +1,297 @@
+[
+  {
+    "timestamp": "2026-09-02T22:52:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T22:55:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T22:58:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:01:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:04:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:07:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:10:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:13:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:16:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:19:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:22:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:25:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:28:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:31:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:34:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:37:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:40:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:43:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:46:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T23:49:19.874053",
+    "event_type": "normal",
+    "user": "john.doe",
+    "source_ip": "192.168.1.100",
+    "process": "explorer.exe",
+    "message": "Normal activity"
+  },
+  {
+    "timestamp": "2026-09-02T22:52:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T22:53:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T22:54:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T22:55:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T22:56:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T22:57:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T22:58:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T22:59:19.874053",
+    "event_type": "failed_login",
+    "user": "admin",
+    "source_ip": "10.0.0.50",
+    "status": "failed",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-09-02T23:02:19.874053",
+    "event_type": "outbound_connection",
+    "source_ip": "192.168.1.100",
+    "destination_ip": "185.130.5.1",
+    "destination_port": 4444,
+    "message": "Suspicious outbound connection"
+  },
+  {
+    "timestamp": "2026-09-02T23:07:19.874053",
+    "event_type": "outbound_connection",
+    "source_ip": "192.168.1.100",
+    "destination_ip": "185.130.5.2",
+    "destination_port": 4445,
+    "message": "Suspicious outbound connection"
+  },
+  {
+    "timestamp": "2026-09-02T23:12:19.874053",
+    "event_type": "outbound_connection",
+    "source_ip": "192.168.1.100",
+    "destination_ip": "185.130.5.3",
+    "destination_port": 4446,
+    "message": "Suspicious outbound connection"
+  },
+  {
+    "timestamp": "2026-09-02T23:17:19.874053",
+    "event_type": "outbound_connection",
+    "source_ip": "192.168.1.100",
+    "destination_ip": "185.130.5.4",
+    "destination_port": 4447,
+    "message": "Suspicious outbound connection"
+  },
+  {
+    "timestamp": "2026-09-02T23:22:19.874053",
+    "event_type": "outbound_connection",
+    "source_ip": "192.168.1.100",
+    "destination_ip": "185.130.5.5",
+    "destination_port": 4448,
+    "message": "Suspicious outbound connection"
+  },
+  {
+    "timestamp": "2026-09-02T23:22:19.874053",
+    "event_type": "process_creation",
+    "user": "admin",
+    "process": "mimikatz.exe",
+    "command_line": "C:\\Windows\\System32\\mimikatz.exe",
+    "message": "Suspicious process: mimikatz.exe"
+  },
+  {
+    "timestamp": "2026-09-02T23:27:19.874053",
+    "event_type": "process_creation",
+    "user": "admin",
+    "process": "nc.exe",
+    "command_line": "C:\\Windows\\System32\\nc.exe",
+    "message": "Suspicious process: nc.exe"
+  },
+  {
+    "timestamp": "2026-09-02T23:32:19.874053",
+    "event_type": "process_creation",
+    "user": "admin",
+    "process": "powershell.exe -e",
+    "command_line": "C:\\Windows\\System32\\powershell.exe -e",
+    "message": "Suspicious process: powershell.exe -e"
+  },
+  {
+    "timestamp": "2026-09-02T23:37:19.874053",
+    "event_type": "privilege_escalation",
+    "user": "admin",
+    "privilege": "SeDebugPrivilege",
+    "message": "SeDebugPrivilege enabled"
+  }
+]

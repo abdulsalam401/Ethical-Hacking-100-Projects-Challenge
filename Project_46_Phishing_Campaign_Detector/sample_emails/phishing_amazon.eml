@@ -1,0 +1,24 @@
+From: billing@amaz0n-secure.top
+To: user@example.com
+Subject: IMPORTANT: Your Amazon Prime Membership Will Be Cancelled
+Date: Mon, 15 Jan 2024 10:00:00 +0000
+Return-Path: <billing@amaz0n-secure.top>
+Reply-To: <billing-verify@amaz0n-secure.top>
+Authentication-Results: spf=fail smtp.mailfrom=amaz0n-secure.top; dkim=none; dmarc=fail
+
+Dear Amazon Customer,
+
+⚠️ IMPORTANT NOTICE ⚠️
+
+Your Amazon Prime membership is scheduled for cancellation due to payment failure.
+
+To keep your membership active, please update your payment information immediately:
+
+https://amaz0n-prime-update.ga/update-payment
+
+If you do not update your payment information within 48 hours, your membership will be cancelled.
+
+This is a critical security matter requiring your immediate attention.
+
+Best regards,
+Amazon Billing Department
