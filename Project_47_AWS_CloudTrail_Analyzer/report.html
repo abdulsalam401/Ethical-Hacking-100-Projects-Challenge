@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AWS CloudTrail Analysis Report</title>
+    <style>
+        body {font-family:'Segoe UI',sans-serif;background:#1a1a2e;color:#e0e0e0;padding:20px;}
+        .container {max-width:1200px;margin:0 auto;}
+        .header {background:linear-gradient(135deg,#16213e,#0f3460);padding:30px;border-radius:10px;margin-bottom:20px;}
+        .header h1 {color:#00d4ff;}
+        .header .warning {color:#ff4444;font-weight:bold;}
+        .section {background:#2d2d44;padding:20px;border-radius:10px;margin:15px 0;}
+        .section h2 {color:#00d4ff;border-bottom:1px solid #3d3d5a;padding-bottom:10px;}
+        .stat-box {display:inline-block;background:#1a1a3e;padding:15px;border-radius:8px;margin:5px;min-width:150px;text-align:center;}
+        .stat-box .value {font-size:24px;font-weight:bold;color:#00d4ff;}
+        .stat-box .label {color:#888;font-size:12px;}
+        .finding {background:#2d2d44;padding:15px;margin:10px 0;border-radius:8px;border-left:4px solid #ffa500;}
+        .finding.critical {border-color:#ff0040;}
+        .finding.high {border-color:#ff4444;}
+        .finding.medium {border-color:#ffa500;}
+        .finding .type {color:#00d4ff;font-weight:bold;}
+        .finding .sev {font-weight:bold;}
+        .sev-critical {color:#ff0040;}
+        .sev-high {color:#ff4444;}
+        .sev-medium {color:#ffa500;}
+        .finding .details {color:#ccc;}
+        .timeline {background:#1a1a3e;padding:10px;border-radius:4px;margin:5px 0;}
+        .timeline .event {padding:5px;border-left:3px solid #ffa500;margin:3px 0;}
+        .timeline .event.critical {border-color:#ff0040;}
+        .timeline .event.high {border-color:#ff4444;}
+        .timeline .event.medium {border-color:#ffa500;}
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background: #2d2d44;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .stat-card .number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+        .stat-card .label {
+            color: #888;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+        .stat-card.critical .number { color: #ff0040; }
+        .stat-card.high .number { color: #ff4444; }
+        .stat-card.medium .number { color: #ffa500; }
+        .stat-card.low .number { color: #4a90d9; }
+        .defense {background:#0f3460;padding:15px;border-radius:8px;margin-top:20px;}
+        .defense h3 {color:#00d4ff;}
+        .defense td {color:#ccc;padding:5px;}
+        .table {width:100%;border-collapse:collapse;}
+        .table th {color:#00d4ff;text-align:left;padding:10px;border-bottom:1px solid #3d3d5a;}
+        .table td {padding:10px;border-bottom:1px solid #2d2d44;}
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>☁️ AWS CloudTrail Analysis Report</h1>
+        <p class="warning">⚠️ EDUCATIONAL USE ONLY ⚠️</p>
+        <p>Generated: 2026-09-10 01:13:26</p>
+        <p>Total Events: 7 | Findings: 5</p>
+    </div>
+    
+    <div class="stats">
+        <div class="stat-card">
+            <div class="number">7</div>
+            <div class="label">Total Events</div>
+        </div>
+        <div class="stat-card critical">
+            <div class="number">2</div>
+            <div class="label">Critical</div>
+        </div>
+        <div class="stat-card high">
+            <div class="number">2</div>
+            <div class="label">High</div>
+        </div>
+        <div class="stat-card medium">
+            <div class="number">1</div>
+            <div class="label">Medium</div>
+        </div>
+        <div class="stat-card low">
+            <div class="number">0</div>
+            <div class="label">Low</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📊 Detection Summary</h2>
+        <table class="table">
+            <tr>
+                <th>Detection Type</th>
+                <th>Count</th>
+                <th>Severity</th>
+            </tr>
+            <tr>
+                <td>Privilege Escalation</td>
+                <td>2</td>
+                <td style="color:#ff0040;">HIGH/CRITICAL</td>
+            </tr>
+            <tr>
+                <td>Unusual API Calls</td>
+                <td>1</td>
+                <td style="color:#ffa500;">MEDIUM</td>
+            </tr>
+            <tr>
+                <td>S3 Policy Changes</td>
+                <td>1</td>
+                <td style="color:#ff4444;">HIGH</td>
+            </tr>
+            <tr>
+                <td>Root User Activity</td>
+                <td>1</td>
+                <td style="color:#ff4444;">HIGH</td>
+            </tr>
+            <tr>
+                <td>Failed API Calls</td>
+                <td>0</td>
+                <td style="color:#ffa500;">MEDIUM</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>⚠️ Findings</h2>
+        <div class="finding critical">
+            <div>
+                <span class="type">PRIVILEGE_ESCALATION</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div class="details">Privilege escalation attempt: AttachUserPolicy by john.doe (AdministratorAccess policy attached!)</div>
+            <div style="font-size:12px;color:#888;">
+                User: john.doe | Source IP: 192.168.1.100 | Time: 2026-09-10T01:11:40.230788
+            </div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="type">PRIVILEGE_ESCALATION</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div class="details">Privilege escalation attempt: CreateAccessKey by root</div>
+            <div style="font-size:12px;color:#888;">
+                User: root | Source IP: 10.0.0.50 | Time: 2026-09-10T01:11:40.230802
+            </div>
+        </div>
+        <div class="finding medium">
+            <div>
+                <span class="type">UNUSUAL_API_CALL</span>
+                <span class="sev sev-medium">[MEDIUM]</span>
+            </div>
+            <div class="details">Large EC2 instance launched: p4d.24xlarge</div>
+            <div style="font-size:12px;color:#888;">
+                User: john.doe | Source IP: 192.168.1.100 | Time: 2026-09-10T01:11:40.230794
+            </div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="type">S3_POLICY_CHANGE</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div class="details">S3 policy change on bucket 'sensitive-data-bucket' by john.doe (Public access granted!)</div>
+            <div style="font-size:12px;color:#888;">
+                User: john.doe | Source IP: 192.168.1.100 | Time: 2026-09-10T01:11:40.230798
+            </div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="type">ROOT_USER_ACTIVITY</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div class="details">Root user activity: CreateAccessKey</div>
+            <div style="font-size:12px;color:#888;">
+                User: root | Source IP: 10.0.0.50 | Time: 2026-09-10T01:11:40.230802
+            </div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📅 Timeline</h2>
+        <div class="timeline">
+            <div class="event critical">
+                <strong>[PRIVILEGE_ESCALATION]</strong> 
+                Privilege escalation attempt: AttachUserPolicy by john.doe (AdministratorAccess policy attached!)
+                <span style="color:#888;font-size:11px;">
+                    | User: john.doe | IP: 192.168.1.100
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event medium">
+                <strong>[UNUSUAL_API_CALL]</strong> 
+                Large EC2 instance launched: p4d.24xlarge
+                <span style="color:#888;font-size:11px;">
+                    | User: john.doe | IP: 192.168.1.100
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event critical">
+                <strong>[S3_POLICY_CHANGE]</strong> 
+                S3 policy change on bucket 'sensitive-data-bucket' by john.doe (Public access granted!)
+                <span style="color:#888;font-size:11px;">
+                    | User: john.doe | IP: 192.168.1.100
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event high">
+                <strong>[PRIVILEGE_ESCALATION]</strong> 
+                Privilege escalation attempt: CreateAccessKey by root
+                <span style="color:#888;font-size:11px;">
+                    | User: root | IP: 10.0.0.50
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event high">
+                <strong>[ROOT_USER_ACTIVITY]</strong> 
+                Root user activity: CreateAccessKey
+                <span style="color:#888;font-size:11px;">
+                    | User: root | IP: 10.0.0.50
+                </span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section defense">
+        <h3>🛡️ Defenses Against Cloud Threats</h3>
+        <table>
+            <tr><th>Defense</th><th>Description</th></tr>
+            <tr><td>Least Privilege IAM</td><td>Grant minimal permissions needed</td></tr>
+            <tr><td>Multi-Factor Authentication</td><td>Require MFA for all users</td></tr>
+            <tr><td>AWS Config Rules</td><td>Monitor for compliance violations</td></tr>
+            <tr><td>CloudTrail Monitoring</td><td>Enable and monitor CloudTrail</td></tr>
+            <tr><td>S3 Block Public Access</td><td>Prevent public bucket exposure</td></tr>
+            <tr><td>Security Hub</td><td>Aggregate security findings</td></tr>
+        </table>
+    </div>
+    
+    <div style="text-align:center;color:#666;margin-top:30px;font-size:12px;">
+        <p>Generated by AWS CloudTrail Analyzer | 100 Ethical Hacking Projects</p>
+        <p>⚠️ For Educational Purposes Only ⚠️</p>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Windows Event Log Analysis Report</title>
+    <style>
+        body {font-family:'Segoe UI',sans-serif;background:#1a1a2e;color:#e0e0e0;padding:20px;}
+        .container {max-width:1200px;margin:0 auto;}
+        .header {background:linear-gradient(135deg,#16213e,#0f3460);padding:30px;border-radius:10px;margin-bottom:20px;}
+        .header h1 {color:#00d4ff;}
+        .header .warning {color:#ff4444;font-weight:bold;}
+        .section {background:#2d2d44;padding:20px;border-radius:10px;margin:15px 0;}
+        .section h2 {color:#00d4ff;border-bottom:1px solid #3d3d5a;padding-bottom:10px;}
+        .stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin:20px 0;}
+        .stat-card {background:#2d2d44;padding:20px;border-radius:10px;text-align:center;}
+        .stat-card .number {font-size:32px;font-weight:bold;color:#00d4ff;}
+        .stat-card .label {color:#888;font-size:12px;margin-top:5px;}
+        .stat-card.critical .number {color:#ff0040;}
+        .stat-card.high .number {color:#ff4444;}
+        .stat-card.medium .number {color:#ffa500;}
+        .stat-card.low .number {color:#4a90d9;}
+        .finding {background:#2d2d44;padding:15px;margin:10px 0;border-radius:8px;border-left:4px solid #ffa500;}
+        .finding.critical {border-color:#ff0040;}
+        .finding.high {border-color:#ff4444;}
+        .finding.medium {border-color:#ffa500;}
+        .finding.low {border-color:#4a90d9;}
+        .finding .type {color:#00d4ff;font-weight:bold;}
+        .finding .sev {font-weight:bold;}
+        .sev-critical {color:#ff0040;}
+        .sev-high {color:#ff4444;}
+        .sev-medium {color:#ffa500;}
+        .sev-low {color:#4a90d9;}
+        .finding .details {color:#ccc;}
+        .timeline {background:#1a1a3e;padding:10px;border-radius:4px;margin:5px 0;}
+        .timeline .event {padding:5px;border-left:3px solid #ffa500;margin:3px 0;}
+        .timeline .event.critical {border-color:#ff0040;}
+        .timeline .event.high {border-color:#ff4444;}
+        .timeline .event.medium {border-color:#ffa500;}
+        .table {width:100%;border-collapse:collapse;}
+        .table th {color:#00d4ff;text-align:left;padding:10px;border-bottom:1px solid #3d3d5a;}
+        .table td {padding:10px;border-bottom:1px solid #2d2d44;}
+        .defense {background:#0f3460;padding:15px;border-radius:8px;margin-top:20px;}
+        .defense h3 {color:#00d4ff;}
+        .defense td {color:#ccc;padding:5px;}
+        .event-id {font-family:monospace;background:#1a1a3e;padding:2px 8px;border-radius:4px;font-size:12px;}
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🪟 Windows Event Log Analysis Report</h1>
+        <p class="warning">⚠️ EDUCATIONAL USE ONLY ⚠️</p>
+        <p>Generated: 2026-09-10 22:21:24</p>
+        <p>Total Events: 17 | Findings: 6</p>
+    </div>
+    
+    <div class="stats">
+        <div class="stat-card">
+            <div class="number">17</div>
+            <div class="label">Total Events</div>
+        </div>
+        <div class="stat-card critical">
+            <div class="number">1</div>
+            <div class="label">Critical</div>
+        </div>
+        <div class="stat-card high">
+            <div class="number">4</div>
+            <div class="label">High</div>
+        </div>
+        <div class="stat-card medium">
+            <div class="number">1</div>
+            <div class="label">Medium</div>
+        </div>
+        <div class="stat-card low">
+            <div class="number">0</div>
+            <div class="label">Low</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📊 Detection Summary</h2>
+        <table class="table">
+            <tr>
+                <th>Event ID</th>
+                <th>Description</th>
+                <th>Findings</th>
+                <th>Severity</th>
+            </tr>
+            <tr>
+                <td><span class="event-id">4625</span></td>
+                <td>Failed Logons</td>
+                <td>1</td>
+                <td style="color:#ff4444;">HIGH</td>
+            </tr>
+            <tr>
+                <td><span class="event-id">4624</span></td>
+                <td>Successful Logons</td>
+                <td>0</td>
+                <td style="color:#ffa500;">MEDIUM</td>
+            </tr>
+            <tr>
+                <td><span class="event-id">4688</span></td>
+                <td>Process Creation</td>
+                <td>2</td>
+                <td style="color:#ff4444;">HIGH</td>
+            </tr>
+            <tr>
+                <td><span class="event-id">4672</span></td>
+                <td>Special Privileges</td>
+                <td>1</td>
+                <td style="color:#ff0040;">CRITICAL</td>
+            </tr>
+            <tr>
+                <td><span class="event-id">4720/4726</span></td>
+                <td>Account Changes</td>
+                <td>2</td>
+                <td style="color:#ff4444;">HIGH</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>⚠️ Findings</h2>
+        <div class="finding high">
+            <div>
+                <span class="type">Brute Force Attack Detected</span>
+                <span class="sev sev-high">[HIGH]</span>
+                <span class="event-id">Event ID: 4625</span>
+            </div>
+            <div class="details">8 failed login attempts for user "administrator" from IP 10.0.0.50</div>
+            <div style="font-size:12px;color:#888;">
+                User: administrator | 
+                Time: 2026-09-10T20:19:31.694054
+                
+            </div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="type">Suspicious Process Created</span>
+                <span class="sev sev-high">[HIGH]</span>
+                <span class="event-id">Event ID: 4688</span>
+            </div>
+            <div class="details">Process "C:\Windows\System32\mimikatz.exe" created by "admin" (matched: mimikatz)</div>
+            <div style="font-size:12px;color:#888;">
+                User: admin | 
+                Time: 2026-09-10T20:39:31.694054
+                
+            </div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="type">Suspicious Process Created</span>
+                <span class="sev sev-high">[HIGH]</span>
+                <span class="event-id">Event ID: 4688</span>
+            </div>
+            <div class="details">Process "C:\Windows\System32\nc.exe" created by "admin" (matched: nc.exe)</div>
+            <div style="font-size:12px;color:#888;">
+                User: admin | 
+                Time: 2026-09-10T20:42:31.694054
+                
+            </div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="type">Dangerous Privileges Assigned</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+                <span class="event-id">Event ID: 4672</span>
+            </div>
+            <div class="details">User "admin" assigned dangerous privileges: SeDebugPrivilege, SeBackupPrivilege, SeRestorePrivilege, SeTakeOwnershipPrivilege</div>
+            <div style="font-size:12px;color:#888;">
+                User: admin | 
+                Time: 2026-09-10T20:54:31.694054
+                
+            </div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="type">User account created</span>
+                <span class="sev sev-high">[HIGH]</span>
+                <span class="event-id">Event ID: 4720</span>
+            </div>
+            <div class="details">User account created: target "backdoor_user" by "admin"</div>
+            <div style="font-size:12px;color:#888;">
+                User: admin | 
+                Time: 2026-09-10T20:59:31.694054
+                 | Target: backdoor_user
+            </div>
+        </div>
+        <div class="finding medium">
+            <div>
+                <span class="type">User account deleted</span>
+                <span class="sev sev-medium">[MEDIUM]</span>
+                <span class="event-id">Event ID: 4726</span>
+            </div>
+            <div class="details">User account deleted: target "temp_user" by "admin"</div>
+            <div style="font-size:12px;color:#888;">
+                User: admin | 
+                Time: 2026-09-10T21:04:31.694054
+                 | Target: temp_user
+            </div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📅 Timeline</h2>
+        <div class="timeline">
+            <div class="event high">
+                <strong>[BRUTE_FORCE]</strong> 
+                8 failed login attempts for user "administrator" from IP 10.0.0.50
+                <span style="color:#888;font-size:11px;">
+                    | User: administrator | Event ID: 4625
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event high">
+                <strong>[SUSPICIOUS_PROCESS]</strong> 
+                Process "C:\Windows\System32\mimikatz.exe" created by "admin" (matched: mimikatz)
+                <span style="color:#888;font-size:11px;">
+                    | User: admin | Event ID: 4688
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event high">
+                <strong>[SUSPICIOUS_PROCESS]</strong> 
+                Process "C:\Windows\System32\nc.exe" created by "admin" (matched: nc.exe)
+                <span style="color:#888;font-size:11px;">
+                    | User: admin | Event ID: 4688
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event critical">
+                <strong>[PRIVILEGE_ESCALATION]</strong> 
+                User "admin" assigned dangerous privileges: SeDebugPrivilege, SeBackupPrivilege, SeRestorePrivilege, SeTakeOwnershipPrivilege
+                <span style="color:#888;font-size:11px;">
+                    | User: admin | Event ID: 4672
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event high">
+                <strong>[ACCOUNT_CHANGE]</strong> 
+                User account created: target "backdoor_user" by "admin"
+                <span style="color:#888;font-size:11px;">
+                    | User: admin | Event ID: 4720
+                </span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="event medium">
+                <strong>[ACCOUNT_CHANGE]</strong> 
+                User account deleted: target "temp_user" by "admin"
+                <span style="color:#888;font-size:11px;">
+                    | User: admin | Event ID: 4726
+                </span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section defense">
+        <h3>🛡️ Defenses Against Windows Attacks</h3>
+        <table>
+            <tr><th>Defense</th><th>Description</th></tr>
+            <tr><td>Advanced Audit Policies</td><td>Enable detailed logging for critical events</td></tr>
+            <tr><td>Monitor Critical Event IDs</td><td>Focus on 4625, 4624, 4688, 4672, 4720, 4726</td></tr>
+            <tr><td>SIEM Integration</td><td>Centralize log collection and analysis</td></tr>
+            <tr><td>Least Privilege</td><td>Minimize administrative rights</td></tr>
+            <tr><td>PowerShell Logging</td><td>Enable script block and module logging</td></tr>
+            <tr><td>EDR Solutions</td><td>Deploy endpoint detection and response</td></tr>
+        </table>
+    </div>
+    
+    <div style="text-align:center;color:#666;margin-top:30px;font-size:12px;">
+        <p>Generated by Windows Event Log Parser | 100 Ethical Hacking Projects</p>
+        <p>⚠️ For Educational Purposes Only ⚠️</p>
+    </div>
+</div>
+</body>
+</html>

@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Progress-49%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
+  <img src="https://img.shields.io/badge/Progress-51%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
 </p>
 
 <p align="center"><b>Hands-on cybersecurity projects for practical ethical hacking and defensive security learning by <a href="https://salamcs.tech">Abdul Salam</a>.</b></p>
@@ -109,6 +109,8 @@ Each project focuses on real-world cybersecurity disciplines:
 | 47 | **Threat Hunting Dashboard** | Threat Hunting | Log-based threat hunting (LOLBins, brute force, C2 beaconing) with rich CLI & HTML report | [Explore](./Project_44_Threat_Hunting_Dashboard) |
 | 48 | **Malware Traffic Analysis** | Network Forensics | C2 beaconing jitter detection, DNS tunneling entropy analysis, DGA classification | [Explore](./Project_45_Malware_Traffic_Analysis) |
 | 49 | **Phishing Campaign Detector** | Email Security | RFC 822 EML parser, SPF/DKIM/DMARC audit, brand typosquatting, URL analysis, risk scoring | [Explore](./Project_46_Phishing_Campaign_Detector) |
+| 50 | **AWS CloudTrail Analyzer** | Cloud Security & Detection | Multi-event CloudTrail parsing, IAM privilege escalation, root activity, S3 exposure | [Explore](./Project_47_AWS_CloudTrail_Analyzer) |
+| 51 | **Windows Event Log Parser** | System Forensics & SIEM | Windows Security log analysis (JSON/CSV), brute force (4625), process creation (4688) | [Explore](./Project_48_Windows_Event_Log_Parser) |
 
 ---
 
@@ -154,7 +156,7 @@ Understand HTTP mechanics, injection vulnerabilities, web application firewalls,
 
 ### 🔹 Phase 3: Host Forensics, System Monitoring & Binary Analysis
 Analyze process execution, inspect volatile memory, detect API manipulation, and parse compiled binaries:
-- **Projects**: [16: Process Monitor & Anti-Debug](./Project_16_Process_Monitor_And_Anti-Debugging_Detector) • [18: Steganography](./Project_18_Steganography_Tool) • [19: Memory Forensics](./Project_19_Memory_Forensics_Analyzer) • [20: Buffer Overflow](./Project_20_Binary_Exploitation—Simple_Buffer_Overflow) • [21: API Hooking Detector](./Project_21_API_Hooking_Detecter) • [27: File Integrity Monitor](./Project_27_File_Integrity_Monitor) • [35: PE/ELF Analyzer](./Project_35_PE_ELF_Analysis_Tool)
+- **Projects**: [16: Process Monitor & Anti-Debug](./Project_16_Process_Monitor_And_Anti-Debugging_Detector) • [18: Steganography](./Project_18_Steganography_Tool) • [19: Memory Forensics](./Project_19_Memory_Forensics_Analyzer) • [20: Buffer Overflow](./Project_20_Binary_Exploitation—Simple_Buffer_Overflow) • [21: API Hooking Detector](./Project_21_API_Hooking_Detecter) • [27: File Integrity Monitor](./Project_27_File_Integrity_Monitor) • [35: PE/ELF Analyzer](./Project_35_PE_ELF_Analysis_Tool) • [48: Windows Event Log Parser](./Project_48_Windows_Event_Log_Parser)
 
 ### 🔹 Phase 4: Offensive Simulation, Malware & Social Engineering
 Safely study adversary techniques, command-and-control architectures, credential harvesting, and phishing:
@@ -162,7 +164,7 @@ Safely study adversary techniques, command-and-control architectures, credential
 
 ### 🔹 Phase 5: Detection Engineering, SIEM & Threat Hunting
 Build proactive defensive capabilities, signature matching, MITRE ATT&CK mapping, and traffic forensics:
-- **Projects**: [22: SIEM Simulator](./Project_22_Log_Analysis_And_SIEM_Simulator) • [38: Auto-Recon Framework](./Project_38_Auto-Recon_Framework) • [40: YARA Rule Engine](./Project_40_YARA_Rule_Engine_Malware_Signature_Scanner) • [41: CVE Exploit Database](./Project_41_CVE_Exploit_Database) • [43: Sigma Rule Engine](./Project_43_Sigma_Rule_Engine) • [44: Threat Hunting Dashboard](./Project_44_Threat_Hunting_Dashboard) • [45: Malware Traffic Analysis](./Project_45_Malware_Traffic_Analysis)
+- **Projects**: [22: SIEM Simulator](./Project_22_Log_Analysis_And_SIEM_Simulator) • [38: Auto-Recon Framework](./Project_38_Auto-Recon_Framework) • [40: YARA Rule Engine](./Project_40_YARA_Rule_Engine_Malware_Signature_Scanner) • [41: CVE Exploit Database](./Project_41_CVE_Exploit_Database) • [43: Sigma Rule Engine](./Project_43_Sigma_Rule_Engine) • [44: Threat Hunting Dashboard](./Project_44_Threat_Hunting_Dashboard) • [45: Malware Traffic Analysis](./Project_45_Malware_Traffic_Analysis) • [47: CloudTrail Analyzer](./Project_47_AWS_CloudTrail_Analyzer)
 
 ---
 

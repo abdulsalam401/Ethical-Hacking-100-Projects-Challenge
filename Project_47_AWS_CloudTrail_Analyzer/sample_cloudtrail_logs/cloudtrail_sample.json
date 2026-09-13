@@ -1,0 +1,127 @@
+[
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "john.doe",
+      "arn": "arn:aws:iam::123456789012:user/john.doe"
+    },
+    "eventTime": "2026-09-10T01:11:40.229053",
+    "eventName": "ListBuckets",
+    "eventSource": "s3.amazonaws.com",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.168.1.100",
+    "userAgent": "aws-cli/2.0.0",
+    "errorCode": "",
+    "responseElements": null
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "john.doe",
+      "arn": "arn:aws:iam::123456789012:user/john.doe"
+    },
+    "eventTime": "2026-09-10T01:11:40.230788",
+    "eventName": "AttachUserPolicy",
+    "eventSource": "iam.amazonaws.com",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.168.1.100",
+    "userAgent": "aws-cli/2.0.0",
+    "requestParameters": {
+      "userName": "john.doe",
+      "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+    },
+    "errorCode": "",
+    "responseElements": null
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "john.doe",
+      "arn": "arn:aws:iam::123456789012:user/john.doe"
+    },
+    "eventTime": "2026-09-10T01:11:40.230794",
+    "eventName": "RunInstances",
+    "eventSource": "ec2.amazonaws.com",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.168.1.100",
+    "userAgent": "aws-cli/2.0.0",
+    "requestParameters": {
+      "instanceType": "p4d.24xlarge",
+      "minCount": 1,
+      "maxCount": 1
+    },
+    "errorCode": "",
+    "responseElements": null
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "john.doe",
+      "arn": "arn:aws:iam::123456789012:user/john.doe"
+    },
+    "eventTime": "2026-09-10T01:11:40.230798",
+    "eventName": "PutBucketPolicy",
+    "eventSource": "s3.amazonaws.com",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.168.1.100",
+    "userAgent": "aws-cli/2.0.0",
+    "requestParameters": {
+      "bucketName": "sensitive-data-bucket",
+      "policy": "{\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":\"*\",\"Action\":\"s3:GetObject\",\"Resource\":\"arn:aws:s3:::sensitive-data-bucket/*\"}]}"
+    },
+    "errorCode": "",
+    "responseElements": null
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "Root",
+      "userName": "root",
+      "arn": "arn:aws:iam::123456789012:root"
+    },
+    "eventTime": "2026-09-10T01:11:40.230802",
+    "eventName": "CreateAccessKey",
+    "eventSource": "iam.amazonaws.com",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "10.0.0.50",
+    "userAgent": "aws-cli/2.0.0",
+    "errorCode": "",
+    "responseElements": null
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "attacker",
+      "arn": "arn:aws:iam::123456789012:user/attacker"
+    },
+    "eventTime": "2026-09-10T01:11:40.230805",
+    "eventName": "AssumeRole",
+    "eventSource": "sts.amazonaws.com",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "10.0.0.100",
+    "userAgent": "aws-cli/2.0.0",
+    "errorCode": "AccessDenied",
+    "responseElements": null
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "attacker",
+      "arn": "arn:aws:iam::123456789012:user/attacker"
+    },
+    "eventTime": "2026-09-10T01:11:40.230809",
+    "eventName": "AssumeRole",
+    "eventSource": "sts.amazonaws.com",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "10.0.0.100",
+    "userAgent": "aws-cli/2.0.0",
+    "errorCode": "AccessDenied",
+    "responseElements": null
+  }
+]
