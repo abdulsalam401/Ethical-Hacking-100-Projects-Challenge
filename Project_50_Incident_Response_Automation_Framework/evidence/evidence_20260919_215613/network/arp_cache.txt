@@ -1,0 +1,1 @@
+_gateway (192.168.10.1) at 6c:9e:7c:f8:1a:32 [ether] on wlan0

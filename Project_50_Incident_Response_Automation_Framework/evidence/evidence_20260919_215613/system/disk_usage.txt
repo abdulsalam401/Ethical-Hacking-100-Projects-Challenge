@@ -1,0 +1,10 @@
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.5G     0  3.5G   0% /dev
+tmpfs           734M  1.7M  733M   1% /run
+/dev/nvme0n1p6  118G   45G   68G  40% /
+tmpfs           3.6G  187M  3.5G   6% /dev/shm
+efivarfs        128K   38K   86K  31% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.6G   78M  3.6G   3% /tmp
+/dev/nvme0n1p5  976M  324K  975M   1% /boot/efi
+tmpfs           734M  168K  734M   1% /run/user/1000

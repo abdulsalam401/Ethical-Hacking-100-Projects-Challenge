@@ -1,0 +1,5 @@
+total 24
+drwxr-xr-x   2 root root  4096 Jul  5 15:37 .
+drwxr-xr-x 157 root root 12288 Sep 19 21:38 ..
+-rw-r--r--   1 root root   188 Mar  6  2026 e2scrub_all
+-rw-r--r--   1 root root   102 Apr 27 12:56 .placeholder

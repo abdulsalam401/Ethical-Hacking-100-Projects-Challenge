@@ -1,0 +1,352 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  27576 14356 ?        Ss   Sep14   0:08 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    Sep14   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    Sep14   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/0:0H-kblockd]
+root          13  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-mm_percpu_wq]
+root          14  0.0  0.0      0     0 ?        S    Sep14   0:05 [ksoftirqd/0]
+root          15  0.0  0.0      0     0 ?        I    Sep14   1:29 [rcu_preempt]
+root          16  0.0  0.0      0     0 ?        S    Sep14   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          17  0.0  0.0      0     0 ?        S    Sep14   0:00 [rcu_exp_gp_kthread_worker]
+root          18  0.0  0.0      0     0 ?        S    Sep14   0:09 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    Sep14   0:00 [kprobe-optimizer]
+root          20  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/0]
+root          21  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/0]
+root          22  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/2]
+root          23  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/2]
+root          24  0.0  0.0      0     0 ?        S    Sep14   0:12 [migration/2]
+root          25  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/2]
+root          27  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/2:0H-kblockd]
+root          28  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/4]
+root          29  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/4]
+root          30  0.0  0.0      0     0 ?        S    Sep14   0:05 [migration/4]
+root          31  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/4]
+root          33  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/4:0H-kblockd]
+root          34  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/6]
+root          35  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/6]
+root          36  0.0  0.0      0     0 ?        S    Sep14   0:17 [migration/6]
+root          37  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/6]
+root          39  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/6:0H-kblockd]
+root          40  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/8]
+root          41  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/8]
+root          42  0.0  0.0      0     0 ?        S    Sep14   0:11 [migration/8]
+root          43  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/8]
+root          45  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/8:0H-kblockd]
+root          46  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/10]
+root          47  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/10]
+root          48  0.0  0.0      0     0 ?        S    Sep14   0:04 [migration/10]
+root          49  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/10]
+root          51  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/10:0H-kblockd]
+root          52  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/1]
+root          53  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/1]
+root          54  0.0  0.0      0     0 ?        S    Sep14   0:02 [migration/1]
+root          55  0.0  0.0      0     0 ?        S    Sep14   0:01 [ksoftirqd/1]
+root          57  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/1:0H-kblockd]
+root          58  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/3]
+root          59  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/3]
+root          60  0.0  0.0      0     0 ?        S    Sep14   0:02 [migration/3]
+root          61  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/3]
+root          63  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/3:0H-kblockd]
+root          64  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/5]
+root          65  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/5]
+root          66  0.0  0.0      0     0 ?        S    Sep14   0:00 [migration/5]
+root          67  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/5]
+root          69  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/5:0H-kblockd]
+root          70  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/7]
+root          71  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/7]
+root          72  0.0  0.0      0     0 ?        S    Sep14   0:02 [migration/7]
+root          73  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/7]
+root          75  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/7:0H-kblockd]
+root          76  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/9]
+root          77  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/9]
+root          78  0.0  0.0      0     0 ?        S    Sep14   0:02 [migration/9]
+root          79  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/9]
+root          81  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/9:0H-kblockd]
+root          82  0.0  0.0      0     0 ?        S    Sep14   0:00 [cpuhp/11]
+root          83  0.0  0.0      0     0 ?        S    Sep14   0:00 [idle_inject/11]
+root          84  0.0  0.0      0     0 ?        S    Sep14   0:00 [migration/11]
+root          85  0.0  0.0      0     0 ?        S    Sep14   0:00 [ksoftirqd/11]
+root          87  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/11:0H-kblockd]
+root          99  0.0  0.0      0     0 ?        S    Sep14   0:00 [kdevtmpfs]
+root         100  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-inet_frag_wq]
+root         101  0.0  0.0      0     0 ?        I    Sep14   0:00 [rcu_tasks_kthread]
+root         102  0.0  0.0      0     0 ?        I    Sep14   0:00 [rcu_tasks_rude_kthread]
+root         103  0.0  0.0      0     0 ?        S    Sep14   0:00 [kauditd]
+root         104  0.0  0.0      0     0 ?        S    Sep14   0:00 [khungtaskd]
+root         105  0.0  0.0      0     0 ?        S    Sep14   0:00 [oom_reaper]
+root         106  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-writeback]
+root         107  0.0  0.0      0     0 ?        S    Sep14   0:16 [kcompactd0]
+root         108  0.0  0.0      0     0 ?        SN   Sep14   0:00 [ksmd]
+root         109  0.0  0.0      0     0 ?        SN   Sep14   0:03 [khugepaged]
+root         110  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-kblockd]
+root         111  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-blkcg_punt_bio]
+root         112  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-kintegrityd]
+root         113  0.2  0.0      0     0 ?        S    Sep14  17:44 [irq/9-acpi]
+root         118  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-tpm_dev_wq]
+root         119  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-edac-poller]
+root         120  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-devfreq_wq]
+root         121  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-quota_events_unbound]
+root         122  0.0  0.0      0     0 ?        S    Sep14   0:00 [irq/25-AMD-Vi0-Evt]
+root         123  0.0  0.0      0     0 ?        S    Sep14   0:00 [irq/26-AMD-Vi0-PPR]
+root         124  0.0  0.0      0     0 ?        S    Sep14   0:00 [irq/27-AMD-Vi0-GA]
+root         126  0.0  0.0      0     0 ?        S    Sep14   0:10 [kswapd0]
+root         127  0.0  0.0      0     0 ?        I    Sep14   6:08 [kdamond.0]
+root         129  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-kthrotld]
+root         132  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-acpi_thermal_pm]
+root         134  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-mld]
+root         135  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-ipv6_addrconf]
+root         136  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-kstrp]
+root         245  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-nvme-wq]
+root         246  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-nvme-reset-wq]
+root         247  0.0  0.0      0     0 ?        S    Sep14   0:00 [watchdogd]
+root         248  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-nvme-delete-wq]
+root         249  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-nvme-auth-wq]
+root         253  0.0  0.0      0     0 ?        S    Sep14   1:53 [irq/49-PNP0C50:0b]
+root         259  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-amdgpu-reset-dev]
+root         260  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-ttm]
+root         261  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         262  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         263  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         264  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-amdgpu_dm_hpd_rx_offload_wq]
+root         265  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-dm_vblank_control_workqueue]
+root         267  0.0  0.0      0     0 ?        S    Sep14   0:00 [card0-crtc0]
+root         268  0.0  0.0      0     0 ?        S    Sep14   0:00 [card0-crtc1]
+root         269  0.0  0.0      0     0 ?        S    Sep14   0:00 [card0-crtc2]
+root         270  0.0  0.0      0     0 ?        S    Sep14   0:00 [card0-crtc3]
+root         271  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-gfx]
+root         272  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.0.0]
+root         273  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.1.0]
+root         274  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.2.0]
+root         275  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.3.0]
+root         276  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.0.1]
+root         277  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.1.1]
+root         278  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.2.1]
+root         279  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-comp_1.3.1]
+root         280  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-sdma0]
+root         281  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-vcn_dec]
+root         282  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-vcn_enc0]
+root         283  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-vcn_enc1]
+root         284  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-jpeg_dec]
+root         318  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/7:1H-kblockd]
+root         323  0.0  0.0      0     0 ?        S    Sep14   0:05 [jbd2/nvme0n1p6-8]
+root         324  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-ext4-rsv-conversion]
+root         343  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/0:1H-kblockd]
+root         362  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/10:1H-kblockd]
+root         373  0.0  0.9 115752 68460 ?        Ss   Sep14   1:42 /usr/lib/systemd/systemd-journald
+systemd+     398  0.0  0.0  83512  5892 ?        Ssl  Sep14   0:00 /usr/lib/systemd/systemd-timesyncd
+root         400  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/8:1H-kblockd]
+root         401  0.0  0.0   9260  4328 ?        Ss   Sep14   0:00 /usr/lib/systemd/systemd-userdbd
+root         402  0.0  0.1  42272 12176 ?        Ss   Sep14   0:05 /usr/lib/systemd/systemd-udevd
+root         432  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/6:1H-kblockd]
+root         433  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/5:1H-kblockd]
+root         442  0.0  0.0      0     0 ?        S    Sep14   0:00 [psimon]
+root         445  0.0  0.0      0     0 ?        S    Sep14   0:00 [psimon]
+root         535  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-cfg80211]
+root         661  0.0  0.0   8392  4988 ?        Ss   Sep14   0:01 /usr/sbin/haveged --Foreground --verbose=1
+root         667  0.0  0.0      0     0 ?        S    Sep14   2:56 [irq/74-rtw88_pci]
+root         668  0.0  0.1 309732  7756 ?        Ssl  Sep14   0:00 /usr/libexec/accounts-daemon
+root         669  0.0  0.0  13092  6584 ?        Ss   Sep14   0:03 /usr/libexec/bluetooth/bluetoothd
+message+     670  0.0  0.1  11948  8680 ?        Ss   Sep14   0:19 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+polkitd      672  0.0  0.1 384924 12132 ?        Ssl  Sep14   0:04 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root         673  0.0  0.0  10160  5080 ?        Ss   Sep14   0:00 /usr/sbin/smartd -n
+root         675  0.0  0.1  11628  7556 ?        Ss   Sep14   0:02 /usr/lib/systemd/systemd-logind
+root         702  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/11:1H-kblockd]
+root         717  0.0  0.2 337444 18180 ?        Ssl  Sep14   0:10 /usr/sbin/NetworkManager --no-daemon
+root         734  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/4:1H-kblockd]
+root         756  0.0  0.1 317840 10132 ?        Ssl  Sep14   0:01 /usr/sbin/ModemManager
+root         773  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-rpciod]
+root         774  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/R-xprtiod]
+root         776  0.0  0.0   6896  2988 ?        Ss   Sep14   0:00 /usr/sbin/cron -f
+root         786  0.0  0.1 385004  9824 ?        Ssl  Sep14   0:00 /usr/sbin/gdm3
+systemd+     808  0.0  0.0   9844  5468 ?        Ss   Sep14   0:31 /usr/lib/systemd/systemd-oomd
+rtkit        840  0.0  0.0  21588  3320 ?        SNsl Sep14   0:01 /usr/libexec/rtkit-daemon
+root         902  0.0  0.0      0     0 ?        S<   Sep14   0:00 [krfcommd]
+colord       974  0.0  0.1 318008 12608 ?        Ssl  Sep14   0:00 /usr/libexec/colord
+root        1019  0.0  0.1 320584 10940 ?        Ssl  Sep14   0:34 /usr/libexec/upowerd
+root        1696  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/2:1H-kblockd]
+root        1782  0.0  0.0 309448  6976 ?        Ssl  Sep14   0:00 /usr/libexec/power-profiles-daemon
+root        2094  0.0  0.1 385840 10748 ?        Sl   Sep14   0:00 gdm-session-worker [pam/gdm-password]
+root        2221  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/1:1H-kblockd]
+salam       2233  0.0  0.1  19636 12396 ?        Ss   Sep14   0:08 /usr/lib/systemd/systemd --user
+salam       2235  0.0  0.0  16528  2688 ?        S    Sep14   0:00 (sd-pam)
+salam       2256  0.0  0.0  10524  6484 ?        Ss   Sep14   0:10 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+salam       2257  0.0  0.1 109180 10944 ?        S<sl Sep14   0:10 /usr/bin/pipewire
+salam       2259  0.0  0.1 183656  9460 ?        SLsl Sep14   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+salam       2263  0.0  0.0   7428  3736 ?        Ss   Sep14   0:00 /usr/bin/mpris-proxy
+salam       2265  0.0  0.3 727676 23288 ?        S<sl Sep14   0:06 /usr/bin/wireplumber
+salam       2266  0.0  0.0  84760  4980 ?        Ssl  Sep14   0:00 /usr/bin/pipewire -c filter-chain.conf
+salam       2267  0.0  0.1 173492 14364 ?        S<sl Sep14   0:12 /usr/bin/pipewire-pulse
+salam       2287  0.0  0.0 169484  6372 tty2     Ssl+ Sep14   0:00 /usr/libexec/gdm-wayland-session /usr/bin/gnome-session
+salam       2297  0.0  0.1 175568  7872 tty2     Sl+  Sep14   0:00 /usr/libexec/gnome-session-init-worker gnome
+salam       2382  0.0  0.0 310744  6908 ?        Ssl  Sep14   0:00 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+salam       2383  0.0  0.0  87372  5016 ?        Ssl  Sep14   0:00 /usr/libexec/gnome-session-ctl --monitor
+salam       2384  0.0  0.0  10664  4916 ?        Ss   Sep14   0:00 /usr/bin/ssh-agent -D
+salam       2397  0.0  0.1 314272  8004 ?        Ssl  Sep14   0:00 /usr/libexec/gvfsd
+salam       2410  0.0  0.0 326012  7112 ?        Sl   Sep14   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+salam       2413  0.0  0.1 613852  9916 ?        Ssl  Sep14   0:00 /usr/libexec/gnome-session-service --session=gnome
+salam       2425  1.7  6.2 9636768 471844 ?      Rsl  Sep14 139:14 /usr/bin/gnome-shell --mode=user
+salam       2468  0.0  0.0 381328  7172 ?        Ssl  Sep14   0:00 /usr/libexec/at-spi-bus-launcher
+salam       2475  0.0  0.0   8508  4720 ?        S    Sep14   0:01 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 12 --address=unix:path=/run/user/1000/at-spi/bus
+salam       2477  0.0  0.0 168940  6980 ?        Sl   Sep14   0:01 /usr/libexec/at-spi2-registryd --use-gnome-session
+salam       2481  0.0  0.0 166960  6408 ?        Ssl  Sep14   0:00 /usr/libexec/dconf-service
+salam       2499  0.0  0.0 308880  6228 ?        Ssl  Sep14   0:00 /usr/libexec/xdg-permission-store
+salam       2501  0.0  0.1 664232 14816 ?        Sl   Sep14   0:00 /usr/libexec/gnome-shell-calendar-server
+salam       2509  0.0  0.5 1507536 39508 ?       Ssl  Sep14   0:00 /usr/libexec/evolution-source-registry
+salam       2523  0.0  0.3 2740056 29156 ?       Sl   Sep14   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+salam       2543  0.0  0.1 386876  8616 ?        Ssl  Sep14   0:26 /usr/bin/ibus-daemon --panel disable
+salam       2544  0.0  0.1 254164  9000 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-a11y-settings
+salam       2547  0.0  0.1 253072  8908 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-color
+salam       2556  0.0  0.1 260824 10336 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-datetime
+salam       2557  0.0  0.1 392340  9772 ?        Ssl  Sep14   0:01 /usr/libexec/gsd-housekeeping
+salam       2558  0.0  0.0 384416  7372 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-keyboard
+salam       2559  0.0  0.1 691572 12600 ?        Ssl  Sep14   0:01 /usr/libexec/gsd-media-keys
+salam       2564  0.0  0.1 542852 12580 ?        Ssl  Sep14   0:01 /usr/libexec/gsd-power
+salam       2569  0.0  0.1 328156 11364 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-print-notifications
+salam       2574  0.0  0.1 392688  7584 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-rfkill
+salam       2579  0.0  0.0 171116  6844 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-screensaver-proxy
+salam       2584  0.0  0.8 1219884 63624 ?       Sl   Sep14   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+salam       2585  0.0  0.1 410648 11308 ?        Ssl  Sep14   0:03 /usr/libexec/gsd-sharing
+salam       2595  0.0  0.1 387008  8192 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-smartcard
+salam       2604  0.0  0.1 255232  8964 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-sound
+salam       2609  0.0  0.1 465292  8792 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-usb-protection
+salam       2615  0.0  0.1 390648  8588 ?        Ssl  Sep14   0:00 /usr/libexec/gsd-wwan
+salam       2616  0.0  0.8 918896 66220 ?        Sl   Sep14   0:06 /usr/bin/kdeconnectd
+salam       2625  0.0  0.1 313704  8512 ?        Sl   Sep14   0:00 /usr/libexec/gsd-disk-utility-notify
+salam       2669  0.0  0.0 170472  7328 ?        Sl   Sep14   0:00 /usr/libexec/ibus-memconf
+salam       2670  0.0  0.4 502528 33092 ?        Sl   Sep14   0:08 /usr/libexec/ibus-extension-gtk3
+salam       2682  0.0  0.0 531144  7344 ?        Sl   Sep14   0:00 /usr/libexec/ibus-portal
+root        2714  0.0  0.1 617996 13356 ?        Ssl  Sep14   0:01 /usr/libexec/udisks2/udisksd
+salam       2732  0.0  0.1 408396 11268 ?        Sl   Sep14   0:00 /usr/libexec/gsd-printer
+salam       2748  0.0  0.3 2739984 29880 ?       Sl   Sep14   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+salam       2788  0.0  0.2 461748 22352 ?        Sl   Sep14   0:00 /usr/libexec/goa-daemon
+salam       2801  0.0  1.7 2090996 134220 ?      SNsl Sep14   0:25 /usr/bin/gnome-software --gapplication-service
+salam       2804  0.0  0.3 885576 28124 ?        SNsl Sep14   0:22 /usr/libexec/localsearch-3
+salam       2807  0.0  0.2 557724 17584 ?        Ssl  Sep14   0:01 /usr/libexec/xdg-desktop-portal
+salam       2817  0.0  0.1 389312  7972 ?        Sl   Sep14   0:00 /usr/libexec/goa-identity-service
+salam       2826  0.0  0.2 1372400 17764 ?       Ssl  Sep14   0:00 /usr/libexec/evolution-calendar-factory
+salam       2839  0.0  0.0 687424  6968 ?        Ssl  Sep14   0:00 /usr/libexec/xdg-document-portal
+root        2848  0.0  0.0   2596  1928 ?        Ss   Sep14   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+salam       2851  0.0  1.3 1369800 102896 ?      Ssl  Sep14   0:03 /usr/libexec/xdg-desktop-portal-gnome
+salam       2864  0.0  0.2 765692 21136 ?        Ssl  Sep14   0:00 /usr/libexec/evolution-addressbook-factory
+salam       2870  0.0  0.1 538472 11044 ?        Ssl  Sep14   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+salam       2879  0.0  0.0 309316  6764 ?        Ssl  Sep14   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+salam       2889  0.0  0.0 309116  6536 ?        Ssl  Sep14   0:00 /usr/libexec/gvfs-goa-volume-monitor
+salam       2901  0.0  0.1 391316  7712 ?        Ssl  Sep14   0:02 /usr/libexec/gvfs-afc-volume-monitor
+salam       2907  0.0  0.1 170596  7568 ?        Sl   Sep14   0:09 /usr/libexec/ibus-engine-simple
+salam       2912  0.0  0.0 310280  7380 ?        Ssl  Sep14   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+salam       2956  0.0  0.0 170300  7040 ?        Ssl  Sep14   0:01 /usr/libexec/gvfsd-metadata
+salam       3409  0.0  0.1 535816  9284 ?        Sl   Sep14   0:00 /usr/libexec/gvfsd-trash --spawner :1.15 /org/gtk/gvfs/exec_spaw/0
+salam       3483  0.0  0.1 388696  9112 ?        Sl   Sep14   0:00 /usr/libexec/gvfsd-recent --spawner :1.15 /org/gtk/gvfs/exec_spaw/1
+salam       3727  0.0  0.3 494200 26784 ?        Ssl  Sep14   0:01 /usr/libexec/xdg-desktop-portal-gtk
+root        4363  0.0  0.4 523800 37168 ?        Ssl  Sep14   0:08 /usr/libexec/fwupd/fwupd
+salam       4451  0.0  0.1 388636  9020 ?        Sl   Sep14   0:00 /usr/libexec/gvfsd-network --spawner :1.15 /org/gtk/gvfs/exec_spaw/2
+salam       4457  0.0  0.1 388500  8736 ?        Sl   Sep14   0:00 /usr/libexec/gvfsd-dnssd --spawner :1.15 /org/gtk/gvfs/exec_spaw/3
+root        4463  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/9:1H-kblockd]
+root        4589  0.0  0.0      0     0 ?        I<   Sep14   0:00 [kworker/3:1H-kblockd]
+salam       4818  0.0  0.0 309376  7220 ?        Ssl  Sep14   0:00 /usr/libexec/flatpak-session-helper
+salam       4823  0.0  0.0   4560   800 ?        Ss   Sep14   0:00 server --sh -n /run/user/1000/.flatpak-helper/pkcs11-flatpak-4818 --provider p11-kit-trust.so pkcs11:model=p11-kit-trust?write-protected=yes
+salam       4843  0.0  1.1 977788 83600 ?        Sl   Sep14   1:27 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.CR7OV3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients -enable-ei-portal
+salam       4858  0.0  0.1 254796 14600 ?        Ssl  Sep14   0:01 /usr/libexec/gsd-xsettings
+salam       4867  0.0  1.4 1780644 111492 ?      Sl   Sep14   0:28 /usr/libexec/mutter-x11-frames
+salam       4884  0.0  0.8 474684 60280 ?        Sl   Sep14   0:00 /usr/libexec/ibus-x11
+root       17271  0.0  0.1  18640  9568 ?        Ss   Sep14   0:05 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+salam      23056  0.0  0.0   7224  2240 ?        S    Sep14   0:00 /bin/bash /usr/bin/brave-browser-stable
+salam      23061  0.0  0.0   5860  1876 ?        S    Sep14   0:00 cat
+salam      23062  0.0  0.0   5860  1856 ?        S    Sep14   0:00 cat
+salam      23063  0.5  5.8 55890944 436120 ?     Sl   Sep14  37:50 /opt/brave.com/brave/brave
+salam      23071  0.0  0.0 54552096 3356 ?       Sl   Sep14   0:00 /opt/brave.com/brave/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/salam/.config/BraveSoftware/Brave-Browser/Crash Reports --metrics-dir=/home/salam/.config/BraveSoftware/Brave-Browser --url=https://cr.brave.com --annotation=lsb-release=Kali GNU/Linux Rolling --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=150.1.92.144 --initial-client-fd=5 --shared-client-connection
+salam      23073  0.0  0.0 54542860 2968 ?       Sl   Sep14   0:00 /opt/brave.com/brave/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/salam/.config/BraveSoftware/Brave-Browser/Crash Reports --url=https://cr.brave.com --annotation=lsb-release=Kali GNU/Linux Rolling --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=150.1.92.144 --initial-client-fd=4 --shared-client-connection
+salam      23086  0.0  0.6 55178136 48592 ?      S    Sep14   0:00 /opt/brave.com/brave/brave --type=zygote --no-zygote-sandbox --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable
+salam      23087  0.0  0.6 55178124 52516 ?      S    Sep14   0:00 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable
+salam      23089  0.0  0.1 55178148 8948 ?       S    Sep14   0:01 /opt/brave.com/brave/brave --type=zygote --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable
+salam      23121  1.1  2.5 55765176 195012 ?     Sl   Sep14  84:24 /opt/brave.com/brave/brave --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --metrics-shmem-handle=4,i,11770094995870178232,854322565645626131,262144 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190708988185955192
+salam      23124  0.0  1.7 55062132 130824 ?     Sl   Sep14   5:47 /opt/brave.com/brave/brave --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,2771408738616924,1048741685951657354,524288 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190708989122997041
+salam      23162  0.0  0.6 55254432 51672 ?      Sl   Sep14   0:18 /opt/brave.com/brave/brave --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,16773651562922418436,5405555232171735198,524288 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190708990060038890
+salam      23225  0.0  1.3 1520725300 104936 ?   Sl   Sep14   0:23 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=7 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=2630129171 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,5270895506571608812,17039987558675833099,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190708992871164437
+salam      23259  0.0  0.9 54966072 72344 ?      Sl   Sep14   0:02 /opt/brave.com/brave/brave --type=utility --utility-sub-type=brave_rewards.mojom.RewardsEngineFactory --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,4183872145276454667,10314255208248586955,524288 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190708993808206286
+salam      24372  0.0  0.9 54966072 72772 ?      Sl   Sep14   0:02 /opt/brave.com/brave/brave --type=utility --utility-sub-type=brave_rewards.mojom.RewardsEngineFactory --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,7372916862030260797,5542331573817805644,524288 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709008800875870
+salam      28323  0.0  1.0 55073488 77796 ?      Sl   Sep14   0:14 /opt/brave.com/brave/brave --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=none --render-node-override=/dev/dri/renderD128 --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12916432664802196255,3297226902208154713,524288 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709024730587303
+root       62796  0.0  0.0      0     0 ?        I    Sep15   0:03 [kworker/6:1-events]
+root       87463  0.0  0.0      0     0 ?        I    Sep15   0:00 [kworker/7:2-mm_percpu_wq]
+salam     128402  0.0  0.0   3580  1912 ?        S    Sep16   0:00 bwrap --unshare-all --die-with-parent --chdir / --ro-bind /usr /usr --dev /dev --ro-bind-try /etc/ld.so.cache /etc/ld.so.cache --ro-bind-try /nix/store /nix/store --tmpfs /tmp-home --tmpfs /tmp-run --clearenv --setenv HOME /tmp-home --setenv XDG_RUNTIME_DIR /tmp-run --setenv XDG_RUNTIME_DIR /run/user/1000 --symlink /usr/lib /lib --symlink /usr/lib64 /lib64 --seccomp 169 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 167
+salam     128404  0.0  0.0   3580  1180 ?        S    Sep16   0:00 bwrap --unshare-all --die-with-parent --chdir / --ro-bind /usr /usr --dev /dev --ro-bind-try /etc/ld.so.cache /etc/ld.so.cache --ro-bind-try /nix/store /nix/store --tmpfs /tmp-home --tmpfs /tmp-run --clearenv --setenv HOME /tmp-home --setenv XDG_RUNTIME_DIR /tmp-run --setenv XDG_RUNTIME_DIR /run/user/1000 --symlink /usr/lib /lib --symlink /usr/lib64 /lib64 --seccomp 169 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 167
+salam     128405  0.0  0.1 145012  9312 ?        Sl   Sep16   0:00 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 167
+root      165010  0.0  0.0      0     0 ?        I    Sep16   0:00 [kworker/9:0-mm_percpu_wq]
+salam     173068  0.0  2.3 1518784092 174740 ?   Sl   Sep17   0:08 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=270 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=31093605108 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,9020414616093734408,15999749965509022100,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709239313170724
+salam     180755  0.0  0.0   3580  1984 ?        SN   Sep17   0:00 bwrap --unshare-all --die-with-parent --chdir / --ro-bind /usr /usr --dev /dev --ro-bind-try /etc/ld.so.cache /etc/ld.so.cache --ro-bind-try /nix/store /nix/store --tmpfs /tmp-home --tmpfs /tmp-run --clearenv --setenv HOME /tmp-home --setenv XDG_RUNTIME_DIR /tmp-run --setenv XDG_RUNTIME_DIR /run/user/1000 --symlink /usr/lib /lib --symlink /usr/lib64 /lib64 --seccomp 48 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 47
+salam     180756  0.0  0.0   3580  1188 ?        SN   Sep17   0:00 bwrap --unshare-all --die-with-parent --chdir / --ro-bind /usr /usr --dev /dev --ro-bind-try /etc/ld.so.cache /etc/ld.so.cache --ro-bind-try /nix/store /nix/store --tmpfs /tmp-home --tmpfs /tmp-run --clearenv --setenv HOME /tmp-home --setenv XDG_RUNTIME_DIR /tmp-run --setenv XDG_RUNTIME_DIR /run/user/1000 --symlink /usr/lib /lib --symlink /usr/lib64 /lib64 --seccomp 48 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 47
+salam     180757  0.0  0.0 145012  6108 ?        SNl  Sep17   0:01 /usr/libexec/glycin-loaders/2+/glycin-image-rs --dbus-fd 47
+salam     188704  0.2  4.2 1518797292 318380 ?   Sl   Sep17   8:25 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=313 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=33372292886 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,15963913500498236189,18203206190565427547,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709279605970231
+root      192736  0.0  0.0      0     0 ?        I    Sep17   0:02 [kworker/10:2-events]
+root      205003  0.0  0.0      0     0 ?        I    Sep17   0:01 [kworker/11:2-mm_percpu_wq]
+salam     205915  0.0  0.0  10944  6712 ?        S    Sep17   0:00 /usr/bin/ssh-agent -D -a /run/user/1000/gcr/.ssh
+root      208138  0.0  0.0      0     0 ?        I    Sep17   0:01 [kworker/5:1-events]
+root      214367  0.0  0.0      0     0 ?        I    Sep17   0:01 [kworker/8:2-events]
+salam     218318  0.0  2.0 1455848 154888 ?      Rl   Sep17   2:06 /usr/bin/x-terminal-emulator
+salam     218338  0.0  0.1  11268  7628 pts/0    Ss+  Sep17   0:01 /usr/bin/zsh
+root      223379  0.0  0.0      0     0 ?        I    Sep17   0:01 [kworker/2:2-events]
+root      223802  0.0  0.0      0     0 ?        I    Sep17   0:00 [kworker/3:1-events]
+salam     224861  0.9  5.5 1522784980 415240 ?   Sl   Sep17  26:07 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=357 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=38961560903 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,13705229438332395090,12258132353054985116,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709320835811587
+salam     235384  0.1  5.5 1522778628 417148 ?   Sl   Sep17   3:46 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=385 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=40604699937 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,14717336914413660514,2358188349131610405,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709347072983359
+root      239346  0.0  0.0      0     0 ?        S    Sep17   0:00 [psimon]
+salam     240577  0.0  0.0  11244  7136 pts/2    Ss+  Sep17   0:01 /usr/bin/zsh
+salam     241323  0.0  2.1 1520783608 158744 ?   Sl   Sep17   0:15 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --extension-process --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=393 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=41263673007 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,14977722161614627361,14122808978985125545,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709354569318151
+salam     244154  0.0  0.1  11360  7688 pts/3    Ss+  Sep17   0:01 /usr/bin/zsh
+salam     245209  0.0  2.1 1522705728 160600 ?   Sl   Sep17   0:15 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=401 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=41700640439 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17077757346448190026,13071268090389465272,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709362065652943
+root      258378  0.0  0.0      0     0 ?        I    Sep17   0:00 [kworker/1:2-mm_percpu_wq]
+salam     268226  0.0  1.6 1518749060 122496 ?   Sl   Sep18   0:01 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=422 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=46049000815 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12855540582856074262,2316337834341958263,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709381743531772
+salam     269157  0.0  1.7 1518761324 132288 ?   Sl   Sep18   0:01 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=423 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=46132293186 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,16557836886023628659,8585137933605004009,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709382680573621
+salam     270066  0.0  3.8 1518817452 290836 ?   Sl   Sep18   1:07 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=437 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=46250182527 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,558129274624075501,1235481240189532229,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709395799159507
+salam     299147  0.2  3.6 1518793640 276536 ?   Sl   Sep18   2:43 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=451 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=50803879149 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,3760353268407039333,12988260338638529444,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709408917745393
+root      315510  0.0  0.0      0     0 ?        I    00:12   0:00 [kworker/11:1-usb_hub_wq]
+root      323715  0.0  0.0      0     0 ?        I    00:34   0:00 [kworker/4:1-events]
+salam     328693  0.0  1.0 3563396 78652 ?       Sl   20:45   0:00 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+root      330852  0.3  0.0      0     0 ?        I    20:50   0:13 [kworker/u48:2-flush-259:0]
+salam     331069  0.1  1.9 1605668 149996 pts/2  Tl   20:51   0:06 xfreerdp /v:10.129.6.61 /u:Administrator /p:*********** /cert:ignore /sec:nla /timeout:30000
+root      334925  0.0  0.0      0     0 ?        I<   21:01   0:00 [kworker/R-uas]
+root      342589  0.1  0.0      0     0 ?        I    21:17   0:02 [kworker/0:2-events]
+root      342833  0.2  0.0      0     0 ?        I    21:17   0:05 [kworker/u48:4-flush-259:0]
+root      345760  0.0  0.0      0     0 ?        I    21:25   0:01 [kworker/0:1-events]
+root      347492  0.4  0.0      0     0 ?        I    21:30   0:07 [kworker/u48:1-sdma0]
+root      348168  0.0  0.0      0     0 ?        I    21:31   0:00 [kworker/1:0-events]
+root      348595  0.0  0.0      0     0 ?        I    21:32   0:00 [kworker/7:0-events]
+root      348644  0.0  0.0      0     0 ?        I    21:32   0:00 [kworker/6:2-usb_hub_wq]
+root      350309  0.0  0.0      0     0 ?        I    21:36   0:00 [kworker/5:2-events]
+root      350670  0.0  0.0      0     0 ?        I    21:37   0:00 [kworker/0:0-events]
+salam     350887  0.0  0.0  11148  7492 pts/4    Ss   21:38   0:00 /usr/bin/zsh
+root      351732  0.0  0.0      0     0 ?        I<   21:39   0:00 [kworker/u49:0-rtw_tx_wq]
+root      351733  0.0  0.0      0     0 ?        I<   21:39   0:00 [kworker/u49:1-ttm]
+root      351955  0.0  0.0      0     0 ?        I    21:40   0:00 [kworker/9:2-cgroup_free]
+root      352054  0.0  0.0      0     0 ?        I<   21:40   0:00 [kworker/u49:11-ttm]
+root      352498  0.0  0.0      0     0 ?        I    21:41   0:00 [kworker/4:0-usb_hub_wq]
+root      352861  0.0  0.0      0     0 ?        I    21:42   0:00 [kworker/8:1-events]
+root      353096  0.4  0.0      0     0 ?        I    21:43   0:03 [kworker/u48:0-events_unbound]
+root      353223  0.0  0.0      0     0 ?        I    21:43   0:00 [kworker/3:0-events]
+salam     355292  6.9  4.4 1518803948 336924 ?   Sl   21:49   0:28 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=483 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=59300197497 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,12732323017059386512,4089512024012386871,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709438903084561
+root      355335  0.2  0.0      0     0 ?        I    21:49   0:00 [kworker/u48:5-events_unbound]
+salam     355383  7.3  4.1 1518804352 311128 ?   Sl   21:49   0:29 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=485 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=59309215182 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8685948810751074723,8556524713555672767,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709440777168259
+root      355496  0.0  0.0      0     0 ?        I    21:49   0:00 [kworker/10:0-usb_hub_wq]
+salam     355617  6.4  5.3 1518833224 403264 ?   Sl   21:49   0:24 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=487 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=59339643439 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,11669389673521568985,9111333082401161369,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709442651251957
+salam     355777  0.0  0.9 1518674944 71044 ?    Sl   21:50   0:00 /opt/brave.com/brave/brave --type=renderer --crashpad-handler-pid=23071 --enable-crash-reporter=be2ad8be-f0d5-4152-b08c-9cf6e1252f82, --enable-distillability-service --origin-trial-public-key=bYUKPJoPnCxeNvu72j4EmPuK7tr1PAC7SHh8ld9Mw3E=,fMS4mpO6buLQ/QMd+zJmxzty/VQ6B1EUZqoCU04zoRU= --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=490 --time-ticks-at-unix-epoch=-1789402776032287 --launch-time-ticks=59358284833 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,15068676210862418796,12304366158940737488,2097152 --field-trial-handle=3,i,17867184812675802086,7496579857903987789,262144 --disable-features=EyeDropper --variations-seed-version --pseudonymization-salt-handle=7,i,13941880131072320917,9515216823254696766,4 --trace-process-track-uuid=3190709445462377504
+root      355975  0.0  0.0      0     0 ?        I<   21:50   0:00 [kworker/u49:2-ttm]
+root      356045  0.0  0.0      0     0 ?        I    21:50   0:00 [kworker/2:0-events]
+root      356523  0.0  0.0   9748  4968 ?        S    21:51   0:00 systemd-userwork: waiting...
+root      356536  0.0  0.0      0     0 ?        I    21:51   0:00 [kworker/4:2-events]
+root      356537  0.2  0.0      0     0 ?        I    21:51   0:00 [kworker/0:3-events_power_efficient]
+root      356563  0.0  0.0   9748  4976 ?        S    21:51   0:00 systemd-userwork: waiting...
+root      356748  0.0  0.0   9748  4948 ?        S    21:52   0:00 systemd-userwork: waiting...
+root      356901  0.0  0.0      0     0 ?        I    21:52   0:00 [kworker/11:0-events]
+root      357866  0.0  0.0      0     0 ?        I    21:54   0:00 [kworker/6:0-events]
+root      358133  0.0  0.0      0     0 ?        I    21:55   0:00 [kworker/u48:3]
+root      358253  0.0  0.0      0     0 ?        I    21:55   0:00 [kworker/10:1-events]
+root      358505  0.0  0.1  20388  7908 pts/4    S+   21:56   0:00 sudo python3 ir_framework.py --collect --output-dir evidence/
+salam     358507  1.0  0.5 395284 42164 ?        SNl  21:56   0:00 /usr/libexec/localsearch-extractor-3 --socket-fd 3
+root      358533  0.0  0.0  20388  2644 pts/1    Ss   21:56   0:00 sudo python3 ir_framework.py --collect --output-dir evidence/
+root      358534 45.4  0.3  34064 23144 pts/1    S+   21:56   0:00 python3 ir_framework.py --collect --output-dir evidence/
+root      358549  0.0  0.0   2692  1856 pts/1    S+   21:56   0:00 /bin/sh -c ps auxww
+root      358550  0.0  0.0   9764  4704 pts/1    R+   21:56   0:00 ps auxww

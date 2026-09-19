@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Incident Response Report</title>
+    <style>
+        body {font-family:'Segoe UI',sans-serif;background:#1a1a2e;color:#e0e0e0;padding:20px;}
+        .container {max-width:1200px;margin:0 auto;}
+        .header {background:linear-gradient(135deg,#16213e,#0f3460);padding:30px;border-radius:10px;margin-bottom:20px;}
+        .header h1 {color:#00d4ff;}
+        .header .warning {color:#ff4444;font-weight:bold;}
+        .section {background:#2d2d44;padding:20px;border-radius:10px;margin:15px 0;}
+        .section h2 {color:#00d4ff;border-bottom:1px solid #3d3d5a;padding-bottom:10px;}
+        .stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin:20px 0;}
+        .stat-card {background:#2d2d44;padding:20px;border-radius:10px;text-align:center;}
+        .stat-card .number {font-size:32px;font-weight:bold;color:#00d4ff;}
+        .stat-card .label {color:#888;font-size:12px;margin-top:5px;}
+        .stat-card.critical .number {color:#ff0040;}
+        .stat-card.high .number {color:#ff4444;}
+        .stat-card.medium .number {color:#ffa500;}
+        .stat-card.good .number {color:#00ff88;}
+        .artifact {background:#2d2d44;padding:15px;margin:10px 0;border-radius:8px;border-left:4px solid #00d4ff;}
+        .artifact .name {color:#00d4ff;font-weight:bold;}
+        .artifact .hash {font-family:monospace;font-size:11px;color:#888;word-break:break-all;}
+        .ioc {background:#2d2d44;padding:15px;margin:10px 0;border-radius:8px;border-left:4px solid #ffa500;}
+        .ioc.critical {border-color:#ff0040;}
+        .ioc.high {border-color:#ff4444;}
+        .ioc.medium {border-color:#ffa500;}
+        .ioc .type {color:#00d4ff;font-weight:bold;}
+        .ioc .sev {font-weight:bold;}
+        .sev-critical {color:#ff0040;}
+        .sev-high {color:#ff4444;}
+        .sev-medium {color:#ffa500;}
+        .table {width:100%;border-collapse:collapse;}
+        .table th {color:#00d4ff;text-align:left;padding:10px;border-bottom:1px solid #3d3d5a;}
+        .table td {padding:10px;border-bottom:1px solid #2d2d44;}
+        .defense {background:#0f3460;padding:15px;border-radius:8px;margin-top:20px;}
+        .defense h3 {color:#00d4ff;}
+        .defense td {color:#ccc;padding:5px;}
+        .recommendation {background:#1a1a3e;padding:10px;margin:5px 0;border-radius:4px;border-left:3px solid #ffa500;}
+        .recommendation.contain {border-color:#ff4444;}
+        .recommendation.eradicate {border-color:#ffa500;}
+        .recommendation.recover {border-color:#00ff88;}
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🚨 Incident Response Report</h1>
+        <p class="warning">⚠️ EDUCATIONAL USE ONLY ⚠️</p>
+        <p>Collection ID: 20260919_215613</p>
+        <p>Hostname: kali | Platform: linux</p>
+        <p>Collection Time: 2026-09-19T21:56:13.892902</p>
+        <p>Total Artifacts: 33 | Total IOCs: 1</p>
+    </div>
+    
+    <div class="stats">
+        <div class="stat-card">
+            <div class="number">33</div>
+            <div class="label">Artifacts Collected</div>
+        </div>
+        <div class="stat-card critical">
+            <div class="number">0</div>
+            <div class="label">Critical IOCs</div>
+        </div>
+        <div class="stat-card high">
+            <div class="number">1</div>
+            <div class="label">High IOCs</div>
+        </div>
+        <div class="stat-card medium">
+            <div class="number">0</div>
+            <div class="label">Medium IOCs</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📁 Evidence Collection Summary</h2>
+        <table class="table">
+            <tr>
+                <th>Category</th>
+                <th>Artifacts</th>
+            </tr>
+            <tr>
+                <td>Files</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>Iocs</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Login</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>Network</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Processes</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>System</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>Tasks</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Users</td>
+                <td>4</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>⚠️ Indicators of Compromise (IOCs)</h2>
+        <div class="ioc high">
+            <div>
+                <span class="type">SUSPICIOUS_PROCESS</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Found 25 suspicious process indicators</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>🔐 Chain of Custody (SHA-256 Hashes)</h2>
+        <table class="table">
+            <tr>
+                <th>Artifact</th>
+                <th>SHA-256 Hash</th>
+            </tr>
+            <tr>
+                <td>kernel_info.txt</td>
+                <td class="hash">e0fb34bb4bd997c476ffe8a46b209e0b...</td>
+            </tr>
+            <tr>
+                <td>os_info.txt</td>
+                <td class="hash">043451fc50b1d0cda8920155027d657d...</td>
+            </tr>
+            <tr>
+                <td>uptime.txt</td>
+                <td class="hash">78de5b74e69b50157b923d8e968248e7...</td>
+            </tr>
+            <tr>
+                <td>disk_usage.txt</td>
+                <td class="hash">6d37cbbfb306fb0c7fcf5b180aa222b7...</td>
+            </tr>
+            <tr>
+                <td>memory_info.txt</td>
+                <td class="hash">7504623e3a5163355df5e360c8a80b1e...</td>
+            </tr>
+            <tr>
+                <td>kernel_modules.txt</td>
+                <td class="hash">d6230a5966f1c851a18225938cba4a79...</td>
+            </tr>
+            <tr>
+                <td>mounts.txt</td>
+                <td class="hash">cae6f40d8a97f11082c38e6922dfceee...</td>
+            </tr>
+            <tr>
+                <td>process_list.txt</td>
+                <td class="hash">df5ade108df0335cf8b8d70035dfb13c...</td>
+            </tr>
+            <tr>
+                <td>process_tree.txt</td>
+                <td class="hash">94de67c39847ef749a8804c7b895cb39...</td>
+            </tr>
+            <tr>
+                <td>suspicious_processes.txt</td>
+                <td class="hash">88f038bded0e6a54884ff34ce83b86e9...</td>
+            </tr>
+            <tr>
+                <td>network_connections.txt</td>
+                <td class="hash">19a176b26f59da7c8379278e7a10e588...</td>
+            </tr>
+            <tr>
+                <td>netstat.txt</td>
+                <td class="hash">b02469cf2d91346a2715fd9d96b750da...</td>
+            </tr>
+            <tr>
+                <td>network_interfaces.txt</td>
+                <td class="hash">45f1237643a29391e8cea430a523caac...</td>
+            </tr>
+            <tr>
+                <td>routing_table.txt</td>
+                <td class="hash">f111773d9d102ec3e9deabade730fd57...</td>
+            </tr>
+            <tr>
+                <td>arp_cache.txt</td>
+                <td class="hash">9f6f78066b1eba1f069b2d4fce580513...</td>
+            </tr>
+            <tr>
+                <td>users.txt</td>
+                <td class="hash">e617f10d0e3da49e925af9d0df92f783...</td>
+            </tr>
+            <tr>
+                <td>shadow.txt</td>
+                <td class="hash">7dbc4fe557aebbccad3008bd8f29d726...</td>
+            </tr>
+            <tr>
+                <td>groups.txt</td>
+                <td class="hash">3adfc3ae2bc8fedfe25f0282a289d6c1...</td>
+            </tr>
+            <tr>
+                <td>logged_in_users.txt</td>
+                <td class="hash">79f6679c8cc8863d36bf428a7c7a63fc...</td>
+            </tr>
+            <tr>
+                <td>user_crontab.txt</td>
+                <td class="hash">0231f8ba18f412cf547afde6fcaf37b6...</td>
+            </tr>
+            <tr>
+                <td>system_cron.txt</td>
+                <td class="hash">22999eb2a0ad48de3d16766d3afea46d...</td>
+            </tr>
+            <tr>
+                <td>etc_crontab.txt</td>
+                <td class="hash">e25eb0e3303ea63ac7452139be788efa...</td>
+            </tr>
+            <tr>
+                <td>cron_d.txt</td>
+                <td class="hash">864cf48d579f41f7a14d823c865aeeb6...</td>
+            </tr>
+            <tr>
+                <td>systemd_timers.txt</td>
+                <td class="hash">3664177edcecd1db5999ee5c74db94ab...</td>
+            </tr>
+            <tr>
+                <td>recent_files.txt</td>
+                <td class="hash">7b82cde5f5e76aae2fc22c8eef6e1990...</td>
+            </tr>
+            <tr>
+                <td>tmp_files.txt</td>
+                <td class="hash">ced94b80ec1f3c4cddac4817634422c0...</td>
+            </tr>
+            <tr>
+                <td>var_tmp_files.txt</td>
+                <td class="hash">da1673e4cce08a0d4c0a56dd0c517024...</td>
+            </tr>
+            <tr>
+                <td>suid_binaries.txt</td>
+                <td class="hash">434b6aac43aa9e8fb6538f1e1b799f8e...</td>
+            </tr>
+            <tr>
+                <td>open_network_files.txt</td>
+                <td class="hash">2e45773c2fdc47fd51c93807381481f0...</td>
+            </tr>
+            <tr>
+                <td>open_files.txt</td>
+                <td class="hash">55337798530e412ad29ebcf5cb514bd4...</td>
+            </tr>
+            <tr>
+                <td colspan="2" style="color:#888;">... and 3 more artifacts</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>📋 Recommended Actions</h2>
+        
+        <h3 style="color:#ff4444;">1. Containment</h3>
+        <div class="recommendation contain">
+            <strong>Isolate the host</strong> from the network immediately to prevent lateral movement
+        </div>
+        <div class="recommendation contain">
+            <strong>Disable compromised accounts</strong> and reset credentials
+        </div>
+        <div class="recommendation contain">
+            <strong>Block malicious IPs</strong> at the firewall level
+        </div>
+        
+        <h3 style="color:#ffa500;">2. Eradication</h3>
+        <div class="recommendation eradicate">
+            <strong>Remove malware</strong> and unauthorized software
+        </div>
+        <div class="recommendation eradicate">
+            <strong>Patch vulnerabilities</strong> that allowed the compromise
+        </div>
+        <div class="recommendation eradicate">
+            <strong>Remove persistence mechanisms</strong> (scheduled tasks, cron jobs, services)
+        </div>
+        
+        <h3 style="color:#00ff88;">3. Recovery</h3>
+        <div class="recommendation recover">
+            <strong>Restore from clean backups</strong> if necessary
+        </div>
+        <div class="recommendation recover">
+            <strong>Monitor for reinfection</strong> with enhanced logging
+        </div>
+        <div class="recommendation recover">
+            <strong>Conduct post-incident review</strong> to improve defenses
+        </div>
+    </div>
+    
+    <div class="section defense">
+        <h3>🛡️ Defenses Against Anti-Forensics</h3>
+        <table>
+            <tr><th>Defense</th><th>Description</th></tr>
+            <tr><td>Immutable Logging</td><td>Ship logs to remote, append-only storage</td></tr>
+            <tr><td>Memory Acquisition</td><td>Capture RAM before shutdown</td></tr>
+            <tr><td>Live Response Tools</td><td>Use trusted, statically-linked binaries</td></tr>
+            <tr><td>Network Isolation</td><td>Prevent attacker remote access during IR</td></tr>
+            <tr><td>Disk Imaging</td><td>Create forensic images before remediation</td></tr>
+            <tr><td>Timeline Analysis</td><td>Correlate events across multiple sources</td></tr>
+        </table>
+    </div>
+    
+    <div style="text-align:center;color:#666;margin-top:30px;font-size:12px;">
+        <p>Generated by IR Framework | 100 Ethical Hacking Projects</p>
+        <p>⚠️ For Educational Purposes Only ⚠️</p>
+    </div>
+</div>
+</body>
+</html>

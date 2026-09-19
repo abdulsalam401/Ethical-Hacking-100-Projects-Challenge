@@ -1,0 +1,12 @@
+{
+  "collection_id": "20260919_215613",
+  "hostname": "kali",
+  "iocs": [
+    {
+      "type": "SUSPICIOUS_PROCESS",
+      "severity": "HIGH",
+      "description": "Found 25 suspicious process indicators"
+    }
+  ],
+  "total_iocs": 1
+}

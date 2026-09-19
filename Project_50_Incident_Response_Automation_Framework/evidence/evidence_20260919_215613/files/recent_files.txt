@@ -1,0 +1,100 @@
+/etc/ld.so.cache
+/etc/resolv.conf
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/tasks/user_crontab.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/tasks/system_cron.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/tasks/systemd_timers.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/tasks/etc_crontab.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/tasks/cron_d.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/network/netstat.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/network/arp_cache.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/network/routing_table.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/network/network_interfaces.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/network/network_connections.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/processes/process_list.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/processes/process_tree.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/users/logged_in_users.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/users/users.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/users/groups.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/users/shadow.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/system/os_info.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/system/memory_info.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/system/uptime.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/system/kernel_info.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/system/kernel_modules.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/system/disk_usage.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/system/mounts.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/evidence/evidence_20260919_215613/iocs/suspicious_processes.txt
+/home/salam/Projects/Ethical-Hacking-100-Projects-Challenge/Project_50_Incident_Response_Automation_Framework/ir_framework.py
+/home/salam/.config/tiling-assistant/tiledSessionRestore2.json
+/home/salam/.config/BraveSoftware/Brave-Browser/segmentation_platform/ukm_db-wal
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlMalware.store
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlMalBin.store
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlUws.store
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlUws.store.4_13434309172339464
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/ChromeExtMalware.store.32_13434307353759064
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlSoceng.store
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlMalBin.store.4_13434309172340564
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlBilling.store.4_13434309172340074
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlSoceng.store.4_13434309172289579
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlMalware.store.4_13434309172338753
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/ChromeExtMalware.store
+/home/salam/.config/BraveSoftware/Brave-Browser/Safe Browsing/UrlBilling.store
+/home/salam/.config/BraveSoftware/Brave-Browser/Local State
+/home/salam/.config/BraveSoftware/Brave-Browser/CertificateRevocation/10786/_metadata/verified_contents.json
+/home/salam/.config/BraveSoftware/Brave-Browser/CertificateRevocation/10786/LICENSE
+/home/salam/.config/BraveSoftware/Brave-Browser/CertificateRevocation/10786/crl-set
+/home/salam/.config/BraveSoftware/Brave-Browser/CertificateRevocation/10786/manifest.json
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Top Sites
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Rewards.log
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Cookies-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Cookies
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Bookmarks
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Reporting and NEL
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Network Action Predictor-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Web Data
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/LOG
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/002095.ldb
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/002091.ldb
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/002088.ldb
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/002093.ldb
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/002089.ldb
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/002094.log
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Local Storage/leveldb/MANIFEST-000001
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/WebStorage/QuotaManager-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/WebStorage/QuotaManager
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Favicons-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Sessions/Session_13434308459525533
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Sessions/Session_13434230299728382
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Sessions/Tabs_13434060468062975
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Preferences
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/DIPS-wal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Shortcuts
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/TransportSecurity
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Favicons
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/History-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/publisher_info_db
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/MediaDeviceSalts
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Reporting and NEL-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/ads_service/database.sqlite-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/ads_service/database.sqlite
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/ads_service/client.json
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/publisher_info_db-journal
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/History
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Session Storage/LOG
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Session Storage/000025.log
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Session Storage/000027.ldb
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/Session Storage/MANIFEST-000001
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/GPUCache/data_0
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/GPUCache/index
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/GPUCache/data_1
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/GPUCache/data_2
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/GPUCache/data_3
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/DawnGraphiteCache/data_1
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_grok.com_0.indexeddb.leveldb/LOG
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_grok.com_0.indexeddb.leveldb/000019.log
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_grok.com_0.indexeddb.leveldb/000021.ldb
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_grok.com_0.indexeddb.leveldb/LOG.old
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_grok.com_0.indexeddb.leveldb/MANIFEST-000001
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_chat.z.ai_0.indexeddb.leveldb/LOG
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_chat.z.ai_0.indexeddb.leveldb/000013.log
+/home/salam/.config/BraveSoftware/Brave-Browser/Profile 2/IndexedDB/https_chat.z.ai_0.indexeddb.leveldb/000016.ldb

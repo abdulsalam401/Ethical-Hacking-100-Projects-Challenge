@@ -1,0 +1,17 @@
+total 64
+drwxrwxrwt 16 root root 4096 Sep 19 21:07 .
+drwxr-xr-x 13 root root 4096 Aug 15 12:31 ..
+drwx------  2 root root 4096 Sep  3 22:29 antigravity-linux.3Fxx1R
+drwx------  2 root root 4096 Sep  6 15:39 antigravity-linux.fJyoEH
+drwx------  2 root root 4096 Sep  6 15:35 antigravity-linux.qERZ5A
+drwx------  2 root root 4096 Sep  3 22:33 antigravity-linux.W8TVWu
+drwx------  3 root root 4096 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-bluetooth.service-FetfeV
+drwx------  3 root root 4096 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-colord.service-RJi6C1
+drwx------  3 root root 4096 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-fwupd.service-a62YWo
+drwx------  3 root root 4096 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-haveged.service-ZNMzgj
+drwx------  3 root root 4096 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-ModemManager.service-wizi56
+drwx------  3 root root 4096 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-NetworkManager.service-W3GnBf
+drwx------  3 root root 4096 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-polkit.service-91RoyN
+drwx------  3 root root 4096 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-power-profiles-daemon.service-VVDlrq
+drwx------  3 root root 4096 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-systemd-logind.service-xUSMZ3
+drwx------  3 root root 4096 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-upower.service-1CN73I

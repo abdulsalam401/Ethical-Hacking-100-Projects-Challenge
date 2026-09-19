@@ -1,0 +1,162 @@
+Module                  Size  Used by
+sg                     45056  0
+uas                    32768  0
+usb_storage            94208  1 uas
+tun                    77824  0
+ccm                    24576  1
+sd_mod                 98304  0
+scsi_mod              339968  4 sd_mod,usb_storage,uas,sg
+scsi_common            16384  5 scsi_mod,sd_mod,usb_storage,uas,sg
+rfcomm                114688  4
+snd_seq_dummy          12288  0
+snd_hrtimer            12288  1
+snd_seq               118784  7 snd_seq_dummy
+snd_seq_device         16384  1 snd_seq
+algif_hash             16384  1
+algif_skcipher         12288  1
+af_alg                 36864  6 algif_hash,algif_skcipher
+sunrpc                905216  1
+qrtr                   57344  2
+bnep                   36864  2
+snd_sof_amd_rembrandt    16384  0
+amd_atl                73728  1
+snd_sof_amd_acp        65536  1 snd_sof_amd_rembrandt
+intel_rapl_msr         24576  0
+snd_sof_pci            24576  1 snd_sof_amd_rembrandt
+intel_rapl_common      53248  1 intel_rapl_msr
+snd_sof_xtensa_dsp     16384  1 snd_sof_amd_acp
+snd_sof               446464  2 snd_sof_amd_acp,snd_sof_pci
+snd_sof_utils          16384  1 snd_sof
+snd_pci_ps             32768  0
+snd_soc_acpi_amd_match    24576  1 snd_pci_ps
+snd_soc_acpi_amd_sdca_quirks    12288  1 snd_soc_acpi_amd_match
+rtw88_8821ce           12288  0
+snd_amd_sdw_acpi       16384  1 snd_pci_ps
+soundwire_amd          49152  1 snd_pci_ps
+rtw88_8821c            94208  1 rtw88_8821ce
+edac_mce_amd           28672  0
+soundwire_generic_allocation    20480  1 soundwire_amd
+btusb                  81920  0
+rtw88_pci              45056  1 rtw88_8821ce
+soundwire_bus        1183744  2 soundwire_generic_allocation,soundwire_amd
+uvcvideo              155648  1
+kvm_amd               241664  0
+nls_ascii              12288  1
+btmtk                  36864  1 btusb
+rtw88_core            282624  2 rtw88_pci,rtw88_8821c
+nls_cp437              16384  1
+btrtl                  36864  1 btusb
+videobuf2_vmalloc      20480  1 uvcvideo
+snd_soc_sdca          126976  2 snd_soc_acpi_amd_sdca_quirks,soundwire_bus
+snd_hda_codec_conexant    36864  1
+vfat                   28672  1
+btbcm                  24576  1 btusb
+uvc                    12288  1 uvcvideo
+fat                   118784  1 vfat
+kvm                  1531904  1 kvm_amd
+btintel                73728  1 btusb
+snd_hda_codec_atihdmi    20480  1
+videobuf2_memops       16384  1 videobuf2_vmalloc
+snd_hda_codec_generic   131072  1 snd_hda_codec_conexant
+snd_soc_core          458752  3 snd_sof,snd_soc_sdca,soundwire_amd
+mac80211             1757184  2 rtw88_pci,rtw88_core
+snd_hda_codec_hdmi     61440  1 snd_hda_codec_atihdmi
+videobuf2_v4l2         36864  1 uvcvideo
+snd_compress           32768  1 snd_soc_core
+snd_hda_intel          65536  2
+bluetooth            1200128  34 btrtl,btmtk,btintel,btbcm,bnep,btusb,rfcomm
+videodev              401408  2 videobuf2_v4l2,uvcvideo
+snd_pcm_dmaengine      20480  1 snd_soc_core
+irqbypass              16384  1 kvm
+snd_hda_codec         229376  5 snd_hda_codec_generic,snd_hda_codec_conexant,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec_atihdmi
+snd_acp_pci            12288  0
+videobuf2_common       90112  4 videobuf2_vmalloc,videobuf2_v4l2,uvcvideo,videobuf2_memops
+snd_amd_acpi_mach      12288  1 snd_acp_pci
+aesni_intel           102400  2
+snd_acp_legacy_common    28672  1 snd_acp_pci
+gf128mul               12288  1 aesni_intel
+mc                     94208  5 videodev,videobuf2_v4l2,uvcvideo,videobuf2_common
+ecdh_generic           16384  2 bluetooth
+wmi_bmof               12288  0
+snd_hda_core          159744  6 snd_hda_codec_generic,snd_hda_codec_conexant,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_codec_atihdmi
+cfg80211             1593344  2 rtw88_core,mac80211
+rapl                   20480  0
+snd_pci_acp6x          16384  0
+snd_pci_acp5x          16384  0
+snd_intel_dspcfg       49152  2 snd_hda_intel,snd_sof
+pcspkr                 12288  0
+snd_intel_sdw_acpi     16384  1 snd_intel_dspcfg
+snd_rn_pci_acp3x       20480  0
+snd_hwdep              24576  1 snd_hda_codec
+k10temp                16384  0
+ee1004                 16384  0
+snd_acp_config         24576  6 snd_rn_pci_acp3x,snd_pci_acp6x,snd_pci_acp5x,snd_sof_amd_rembrandt,snd_acp_pci,snd_pci_ps
+snd_soc_acpi           16384  5 snd_sof_amd_acp,snd_acp_legacy_common,snd_acp_config,snd_amd_acpi_mach,snd_pci_ps
+rfkill                 45056  7 bluetooth,cfg80211
+libarc4                12288  1 mac80211
+snd_pcm               217088  15 snd_sof_amd_acp,snd_hda_codec_hdmi,snd_pci_acp6x,snd_acp_legacy_common,snd_hda_intel,snd_hda_codec,snd_sof,snd_soc_sdca,snd_compress,snd_soc_core,snd_sof_utils,soundwire_amd,snd_hda_core,snd_pci_ps,snd_pcm_dmaengine
+snd_pci_acp3x          16384  0
+soc_button_array       20480  0
+ac                     16384  0
+cm32181                12288  0
+snd_timer              53248  3 snd_seq,snd_hrtimer,snd_pcm
+snd                   159744  20 snd_hda_codec_generic,snd_seq,snd_hda_codec_conexant,snd_seq_device,snd_hda_codec_hdmi,snd_hwdep,snd_hda_intel,snd_hda_codec,snd_sof,snd_soc_sdca,snd_timer,snd_compress,snd_soc_core,snd_pcm
+industrialio          147456  1 cm32181
+ccp                   196608  1 kvm_amd
+soundcore              16384  1 snd
+joydev                 32768  0
+evdev                  32768  12
+binfmt_misc            28672  1
+msr                    12288  0
+i2c_dev                28672  0
+configfs               65536  1
+efi_pstore             12288  0
+efivarfs               32768  1
+autofs4                61440  2
+ext4                 1257472  1
+mbcache                20480  1 ext4
+jbd2                  200704  1 ext4
+crc32c_cryptoapi       12288  0
+amdgpu              21245952  26
+drm_buddy              12288  1 amdgpu
+amdxcp                 16384  1 amdgpu
+drm_panel_backlight_quirks    12288  1 amdgpu
+gpu_sched              69632  1 amdgpu
+drm_ttm_helper         20480  2 amdgpu
+ttm                   159744  2 amdgpu,drm_ttm_helper
+drm_exec               12288  1 amdgpu
+i2c_algo_bit           16384  1 amdgpu
+drm_suballoc_helper    24576  1 amdgpu
+drm_display_helper    311296  1 amdgpu
+cec                    81920  2 drm_display_helper,amdgpu
+rc_core                81920  1 cec
+hid_multitouch         40960  0
+drm_client_lib         16384  1 amdgpu
+xhci_pci               24576  0
+hid_generic            12288  0
+xhci_hcd              430080  1 xhci_pci
+drm_kms_helper        266240  4 drm_display_helper,amdgpu,drm_ttm_helper,drm_client_lib
+i2c_hid_acpi           12288  0
+i2c_hid                45056  1 i2c_hid_acpi
+usbcore               442368  7 xhci_hcd,btmtk,usb_storage,uvcvideo,btusb,xhci_pci,uas
+nvme                   69632  3
+amd_sfh                69632  0
+sp5100_tco             20480  0
+battery                28672  0
+serio_raw              16384  0
+hid                   282624  5 i2c_hid,hid_multitouch,snd_soc_sdca,hid_generic,amd_sfh
+drm                   929792  24 gpu_sched,i2c_hid,drm_panel_backlight_quirks,drm_kms_helper,drm_exec,drm_suballoc_helper,drm_display_helper,drm_buddy,amdgpu,drm_ttm_helper,drm_client_lib,ttm,amdxcp
+watchdog               53248  1 sp5100_tco
+video                  81920  1 amdgpu
+crc16                  12288  3 bluetooth,amdgpu,ext4
+nvme_core             249856  4 nvme
+usb_common             20480  3 xhci_hcd,usbcore,uvcvideo
+r8169                 147456  0
+realtek                61440  1
+nvme_keyring           20480  1 nvme_core
+i2c_piix4              32768  0
+nvme_auth              32768  1 nvme_core
+phy_package            16384  1 realtek
+wmi                    36864  2 video,wmi_bmof
+button                 28672  0
+i2c_smbus              20480  1 i2c_piix4

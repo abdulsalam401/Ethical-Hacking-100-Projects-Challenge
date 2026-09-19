@@ -1,0 +1,56 @@
+COMMAND      PID             USER  FD   TYPE DEVICE  SIZE/OFF    NODE NAME
+systemd        1             root cwd    DIR  259,6      4096       2 /
+systemd        1             root rtd    DIR  259,6      4096       2 /
+systemd        1             root txt    REG  259,6    172112 4096352 /usr/lib/systemd/systemd
+systemd        1             root mem    REG  259,6    186312 4065206 /usr/lib/x86_64-linux-gnu/libaudit.so.1.0.0
+systemd        1             root mem    REG  259,6    182560 4078933 /usr/lib/x86_64-linux-gnu/libseccomp.so.2.6.1
+systemd        1             root mem    REG  259,6    448600 4069642 /usr/lib/x86_64-linux-gnu/libbpf.so.1.7.0
+systemd        1             root mem    REG  259,6   1205576 4090413 /usr/lib/x86_64-linux-gnu/libsystemd.so.0.44.0
+systemd        1             root mem    REG  259,6    400384 4067866 /usr/lib/x86_64-linux-gnu/libblkid.so.1.1.0
+systemd        1             root mem    REG  259,6    523008 4064302 /usr/lib/x86_64-linux-gnu/libmount.so.1.1.0
+systemd        1             root mem    REG  259,6   6483312 4065330 /usr/lib/x86_64-linux-gnu/libcrypto.so.3
+systemd        1             root mem    REG  259,6    117384 4069636 /usr/lib/x86_64-linux-gnu/libelf-0.195.so
+systemd        1             root mem    REG  259,6    821240 4065277 /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7
+systemd        1             root mem    REG  259,6    711216 4063292 /usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0
+systemd        1             root mem    REG  259,6   2014472 4063840 /usr/lib/x86_64-linux-gnu/libc.so.6
+systemd        1             root mem    REG  259,6   5813144 4067607 /usr/lib/x86_64-linux-gnu/systemd/libsystemd-shared-261.so
+systemd        1             root mem    REG  259,6    121328 4065599 /usr/lib/x86_64-linux-gnu/libz.so.1.3.2
+systemd        1             root mem    REG  259,6    108616 4069451 /usr/lib/x86_64-linux-gnu/libkmod.so.2.5.1
+systemd        1             root mem    REG  259,6    202984 4067328 /usr/lib/x86_64-linux-gnu/libselinux.so.1
+systemd        1             root mem    REG  259,6   2861488 4067605 /usr/lib/x86_64-linux-gnu/systemd/libsystemd-core-261.so
+systemd        1             root mem    REG  259,6     84728 4097185 /usr/lib/x86_64-linux-gnu/libapparmor.so.1.24.3
+systemd        1             root mem    REG  259,6   1001688 4063844 /usr/lib/x86_64-linux-gnu/libm.so.6
+systemd        1             root mem    REG  259,6     34792 4069322 /usr/lib/x86_64-linux-gnu/libcap-ng.so.0.0.0
+systemd        1             root mem    REG  259,6    230200 4063837 /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+systemd        1             root  18u   REG  259,6    154640 4096480 /usr/lib/systemd/systemd-executor
+kthreadd       2             root cwd    DIR  259,6      4096       2 /
+kthreadd       2             root rtd    DIR  259,6      4096       2 /
+pool_work      3             root cwd    DIR  259,6      4096       2 /
+pool_work      3             root rtd    DIR  259,6      4096       2 /
+kworker/R      4             root cwd    DIR  259,6      4096       2 /
+kworker/R      4             root rtd    DIR  259,6      4096       2 /
+kworker/R      5             root cwd    DIR  259,6      4096       2 /
+kworker/R      5             root rtd    DIR  259,6      4096       2 /
+kworker/R      6             root cwd    DIR  259,6      4096       2 /
+kworker/R      6             root rtd    DIR  259,6      4096       2 /
+kworker/R      7             root cwd    DIR  259,6      4096       2 /
+kworker/R      7             root rtd    DIR  259,6      4096       2 /
+kworker/R      8             root cwd    DIR  259,6      4096       2 /
+kworker/R      8             root rtd    DIR  259,6      4096       2 /
+kworker/0     10             root cwd    DIR  259,6      4096       2 /
+kworker/0     10             root rtd    DIR  259,6      4096       2 /
+kworker/R     13             root cwd    DIR  259,6      4096       2 /
+kworker/R     13             root rtd    DIR  259,6      4096       2 /
+ksoftirqd     14             root cwd    DIR  259,6      4096       2 /
+ksoftirqd     14             root rtd    DIR  259,6      4096       2 /
+rcu_preem     15             root cwd    DIR  259,6      4096       2 /
+rcu_preem     15             root rtd    DIR  259,6      4096       2 /
+rcu_exp_p     16             root cwd    DIR  259,6      4096       2 /
+rcu_exp_p     16             root rtd    DIR  259,6      4096       2 /
+rcu_exp_g     17             root cwd    DIR  259,6      4096       2 /
+lsof: WARNING: can't stat() fuse.gvfsd-fuse file system /run/user/1000/gvfs
+      Output information may be incomplete.
+lsof: WARNING: can't stat() fuse.portal file system /run/user/1000/doc
+      Output information may be incomplete.
+lsof: WARNING: can't stat() fuse file system /tmp/com.freerdp.client.cliprdr.331069
+      Output information may be incomplete.

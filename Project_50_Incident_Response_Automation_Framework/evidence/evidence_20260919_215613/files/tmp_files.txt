@@ -1,0 +1,32 @@
+total 488
+drwxrwxrwt 21 root  root     600 Sep 19 21:50 .
+drwxr-xr-x 18 root  root    4096 Aug 28 23:18 ..
+d?????????  ? ?     ?          ?            ? com.freerdp.client.cliprdr.331069
+drwxrwxrwt  2 root  root      40 Sep 14 11:41 .font-unix
+drwxr-xr-x  2 salam salam     40 Sep 16 11:30 hsperfdata_salam
+drwxrwxrwt  2 root  root      40 Sep 14 11:41 .ICE-unix
+drwxrwxr-x  4 salam salam     80 Sep 17 10:36 node-compile-cache
+drwx------  2 salam salam     80 Sep 14 22:03 org.chromium.Chromium.smcnk7
+-rw-------  1 salam salam   3359 Sep 17 22:25 .org.chromium.Chromium.waiOOx
+drwx-----T  2 salam salam    120 Sep 17 10:36 salam-antigravity-ide-zsh
+-rw-rw-r--  1 salam salam    147 Sep 19 20:45 salam-custom-d2dl.css
+-rw-rw-r--  1 salam salam    182 Sep 19 20:45 salam-documents-dash2dock-lite.desktop
+-rw-rw-r--  1 salam salam    182 Sep 19 20:45 salam-downloads-dash2dock-lite.desktop
+-rw-rw-r--  1 salam salam    270 Sep 19 20:45 salam-trash-dash2dock-lite.desktop
+srwxrwxr-x  1 salam salam      0 Sep 17 10:39 server_b99ea5fa3b34c78a
+drwx------  3 root  root      60 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-bluetooth.service-LPRvLL
+drwx------  3 root  root      60 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-colord.service-Np0upH
+drwx------  3 root  root      60 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-fwupd.service-BlxJ7A
+drwx------  3 root  root      60 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-ModemManager.service-uhJuOJ
+drwx------  3 root  root      60 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-NetworkManager.service-EOub9C
+drwx------  3 root  root      60 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-polkit.service-unaPUY
+drwx------  3 root  root      60 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-power-profiles-daemon.service-vZGkVo
+drwx------  3 root  root      60 Sep 14 11:41 systemd-private-b0f981f6694c443fb87a96abde9b17de-systemd-logind.service-9Z5xRJ
+drwx------  3 root  root      60 Sep 14 11:42 systemd-private-b0f981f6694c443fb87a96abde9b17de-upower.service-Tc1oOz
+-rw-rw-r--  1 salam salam 463641 Sep 17 10:40 unleash-repo-schema-v1-codeium-language-server.json
+drwxrwxr-x  2 salam salam     40 Sep 17 13:33 vscode-typescript1000
+-r--r--r--  1 salam salam     11 Sep 14 11:42 .X0-lock
+drwxrwxrwt  2 root  root      80 Sep 14 11:42 .X11-unix
+-r--r--r--  1 salam salam     11 Sep 14 11:42 .X1-lock
+drwxrwxrwt  2 root  root      40 Sep 14 11:41 .XIM-unix
+ls: cannot access '/tmp/com.freerdp.client.cliprdr.331069': Permission denied

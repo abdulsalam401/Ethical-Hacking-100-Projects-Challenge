@@ -1,0 +1,12 @@
+NEXT                            LEFT LAST                              PASSED UNIT                         ACTIVATES
+Sat 2026-09-19 22:09:29 PKT    13min Sat 2026-09-19 21:17:43 PKT    38min ago fwupd-refresh.timer          fwupd-refresh.service
+Sun 2026-09-20 00:00:00 PKT  2h 3min Sat 2026-09-19 00:00:21 PKT 1h 58min ago dpkg-db-backup.timer         dpkg-db-backup.service
+Sun 2026-09-20 00:02:33 PKT  2h 6min Sat 2026-09-19 00:41:41 PKT 1h 17min ago logrotate.timer              logrotate.service
+Sun 2026-09-20 03:10:41 PKT 5h 14min Sun 2026-09-13 21:12:01 PKT            - e2scrub_all.timer            e2scrub_all.service
+Sun 2026-09-20 05:36:11 PKT       7h Mon 2026-09-14 11:57:03 PKT      16h ago systemd-tmpfiles-clean.timer systemd-tmpfiles-clean.service
+Sun 2026-09-20 06:16:42 PKT       8h Sat 2026-09-19 20:44:10 PKT 1h 12min ago apt-daily-upgrade.timer      apt-daily-upgrade.service
+Sun 2026-09-20 06:21:12 PKT       8h Sat 2026-09-19 20:44:10 PKT 1h 12min ago apt-daily.timer              apt-daily.service
+Sun 2026-09-20 07:33:25 PKT       9h Sat 2026-09-19 20:44:10 PKT 1h 12min ago man-db.timer                 man-db.service
+Mon 2026-09-21 00:18:18 PKT 1 day 2h Mon 2026-09-14 09:52:37 PKT            - fstrim.timer                 fstrim.service
+
+9 timers listed.

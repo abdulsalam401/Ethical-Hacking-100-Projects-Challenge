@@ -1,0 +1,45 @@
+-rw-r--r-- 1 root root 1042 Apr 27 12:56 /etc/crontab
+
+/etc/cron.d:
+total 24
+drwxr-xr-x   2 root root  4096 Jul  5 15:37 .
+drwxr-xr-x 157 root root 12288 Sep 19 21:38 ..
+-rw-r--r--   1 root root   188 Mar  6  2026 e2scrub_all
+-rw-r--r--   1 root root   102 Apr 27 12:56 .placeholder
+
+/etc/cron.daily:
+total 36
+drwxr-xr-x   2 root root  4096 Aug 28 23:16 .
+drwxr-xr-x 157 root root 12288 Sep 19 21:38 ..
+-rwxr-xr-x   1 root root  1478 Apr 14 12:24 apt-compat
+lrwxrwxrwx   1 root root    39 Jul 24 08:06 brave-browser -> /opt/brave.com/brave/cron/brave-browser
+-rwxr-xr-x   1 root root   123 Mar 27 14:30 dpkg
+-rwxr-xr-x   1 root root   377 Jul 14  2024 logrotate
+-rwxr-xr-x   1 root root  1395 May  2  2025 man-db
+-rw-r--r--   1 root root   102 Apr 27 12:56 .placeholder
+
+/etc/cron.hourly:
+total 20
+drwxr-xr-x   2 root root  4096 Jul  5 15:24 .
+drwxr-xr-x 157 root root 12288 Sep 19 21:38 ..
+-rw-r--r--   1 root root   102 Apr 27 12:56 .placeholder
+
+/etc/cron.monthly:
+total 20
+drwxr-xr-x   2 root root  4096 Jul  5 15:24 .
+drwxr-xr-x 157 root root 12288 Sep 19 21:38 ..
+-rw-r--r--   1 root root   102 Apr 27 12:56 .placeholder
+
+/etc/cron.weekly:
+total 28
+drwxr-xr-x   2 root root  4096 Jul 15 14:43 .
+drwxr-xr-x 157 root root 12288 Sep 19 21:38 ..
+-rwxr-xr-x   1 root root  1055 May  2  2025 man-db
+-rw-r--r--   1 root root   102 Apr 27 12:56 .placeholder
+-rwxr-xr-x   1 root root   322 Jun 26 19:54 tor
+
+/etc/cron.yearly:
+total 20
+drwxr-xr-x   2 root root  4096 Jul  5 15:24 .
+drwxr-xr-x 157 root root 12288 Sep 19 21:38 ..
+-rw-r--r--   1 root root   102 Apr 27 12:56 .placeholder

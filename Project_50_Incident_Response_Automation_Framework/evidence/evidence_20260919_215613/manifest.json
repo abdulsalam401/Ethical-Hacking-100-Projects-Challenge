@@ -1,0 +1,276 @@
+{
+  "collection_id": "20260919_215613",
+  "hostname": "kali",
+  "platform": "linux",
+  "start_time": "2026-09-19T21:56:13.892902",
+  "end_time": "2026-09-19T21:56:38.177957",
+  "artifacts": [
+    {
+      "name": "kernel_info",
+      "path": "evidence/evidence_20260919_215613/system/kernel_info.txt",
+      "size": 99,
+      "sha256": "e0fb34bb4bd997c476ffe8a46b209e0b30fb2d07161d6d3a3764138efcab2d8c",
+      "timestamp": "2026-09-19T21:56:13.896198"
+    },
+    {
+      "name": "os_info",
+      "path": "evidence/evidence_20260919_215613/system/os_info.txt",
+      "size": 279,
+      "sha256": "043451fc50b1d0cda8920155027d657dd91c2939907332ab57d53b4e35521ae4",
+      "timestamp": "2026-09-19T21:56:13.897801"
+    },
+    {
+      "name": "uptime",
+      "path": "evidence/evidence_20260919_215613/system/uptime.txt",
+      "size": 69,
+      "sha256": "78de5b74e69b50157b923d8e968248e784c61fb256c5c99572de58b0f38e28ca",
+      "timestamp": "2026-09-19T21:56:13.900343"
+    },
+    {
+      "name": "disk_usage",
+      "path": "evidence/evidence_20260919_215613/system/disk_usage.txt",
+      "size": 510,
+      "sha256": "6d37cbbfb306fb0c7fcf5b180aa222b7eacd7ff554babb5809fa1ae656f56def",
+      "timestamp": "2026-09-19T21:56:13.903039"
+    },
+    {
+      "name": "memory_info",
+      "path": "evidence/evidence_20260919_215613/system/memory_info.txt",
+      "size": 207,
+      "sha256": "7504623e3a5163355df5e360c8a80b1eb07b64ddb29ea9c2b544b8ea97367a74",
+      "timestamp": "2026-09-19T21:56:13.905414"
+    },
+    {
+      "name": "kernel_modules",
+      "path": "evidence/evidence_20260919_215613/system/kernel_modules.txt",
+      "size": 7651,
+      "sha256": "d6230a5966f1c851a18225938cba4a79e2da2fa25cc2cb8bd8ff2cf585e33f8b",
+      "timestamp": "2026-09-19T21:56:13.913628"
+    },
+    {
+      "name": "mounts",
+      "path": "evidence/evidence_20260919_215613/system/mounts.txt",
+      "size": 2512,
+      "sha256": "cae6f40d8a97f11082c38e6922dfceeefa010ef739f793b9556d32fc6495f2a9",
+      "timestamp": "2026-09-19T21:56:13.916238"
+    },
+    {
+      "name": "process_list",
+      "path": "evidence/evidence_20260919_215613/processes/process_list.txt",
+      "size": 53282,
+      "sha256": "df5ade108df0335cf8b8d70035dfb13cd893ddc3eee02dc46559561d1826a225",
+      "timestamp": "2026-09-19T21:56:13.937157"
+    },
+    {
+      "name": "process_tree",
+      "path": "evidence/evidence_20260919_215613/processes/process_tree.txt",
+      "size": 15706,
+      "sha256": "94de67c39847ef749a8804c7b895cb39f2c556ed9bd29e8a56f98329daff02d2",
+      "timestamp": "2026-09-19T21:56:13.956708"
+    },
+    {
+      "name": "suspicious_processes",
+      "path": "evidence/evidence_20260919_215613/iocs/suspicious_processes.txt",
+      "size": 16258,
+      "sha256": "88f038bded0e6a54884ff34ce83b86e96912247afd9d665d02185f95ecc9269a",
+      "timestamp": "2026-09-19T21:56:14.486253"
+    },
+    {
+      "name": "network_connections",
+      "path": "evidence/evidence_20260919_215613/network/network_connections.txt",
+      "size": 1071,
+      "sha256": "19a176b26f59da7c8379278e7a10e588fd84a509f278ed1785bde765db747ff5",
+      "timestamp": "2026-09-19T21:56:14.549021"
+    },
+    {
+      "name": "netstat",
+      "path": "evidence/evidence_20260919_215613/network/netstat.txt",
+      "size": 70849,
+      "sha256": "b02469cf2d91346a2715fd9d96b750da494c474dc3f547b00db4c6456ac98ab7",
+      "timestamp": "2026-09-19T21:56:14.554016"
+    },
+    {
+      "name": "network_interfaces",
+      "path": "evidence/evidence_20260919_215613/network/network_interfaces.txt",
+      "size": 883,
+      "sha256": "45f1237643a29391e8cea430a523caac5c686f1fde26322de8138ae7a3986232",
+      "timestamp": "2026-09-19T21:56:14.555896"
+    },
+    {
+      "name": "routing_table",
+      "path": "evidence/evidence_20260919_215613/network/routing_table.txt",
+      "size": 154,
+      "sha256": "f111773d9d102ec3e9deabade730fd570bde6ff04204c68b5e4a4314eb99067e",
+      "timestamp": "2026-09-19T21:56:14.557807"
+    },
+    {
+      "name": "arp_cache",
+      "path": "evidence/evidence_20260919_215613/network/arp_cache.txt",
+      "size": 62,
+      "sha256": "9f6f78066b1eba1f069b2d4fce580513f1e61afb1304c67223d95165f4c123a4",
+      "timestamp": "2026-09-19T21:56:14.559977"
+    },
+    {
+      "name": "users",
+      "path": "evidence/evidence_20260919_215613/users/users.txt",
+      "size": 2756,
+      "sha256": "e617f10d0e3da49e925af9d0df92f783606e0e8f28f99180839bec4f3f5f617b",
+      "timestamp": "2026-09-19T21:56:15.135145"
+    },
+    {
+      "name": "shadow",
+      "path": "evidence/evidence_20260919_215613/users/shadow.txt",
+      "size": 1270,
+      "sha256": "7dbc4fe557aebbccad3008bd8f29d726f2f4842b21ffd819991deb4a477a8aa4",
+      "timestamp": "2026-09-19T21:56:15.136555"
+    },
+    {
+      "name": "groups",
+      "path": "evidence/evidence_20260919_215613/users/groups.txt",
+      "size": 1160,
+      "sha256": "3adfc3ae2bc8fedfe25f0282a289d6c17f7c97957d3e8c7516326b25209b1a75",
+      "timestamp": "2026-09-19T21:56:15.137789"
+    },
+    {
+      "name": "logged_in_users",
+      "path": "evidence/evidence_20260919_215613/users/logged_in_users.txt",
+      "size": 78,
+      "sha256": "79f6679c8cc8863d36bf428a7c7a63fcef4bc325b0410d316709ee8755f4f7f6",
+      "timestamp": "2026-09-19T21:56:15.140087"
+    },
+    {
+      "name": "user_crontab",
+      "path": "evidence/evidence_20260919_215613/tasks/user_crontab.txt",
+      "size": 20,
+      "sha256": "0231f8ba18f412cf547afde6fcaf37b6b6d85576489b5f1cac23924ae468ef5a",
+      "timestamp": "2026-09-19T21:56:15.143549"
+    },
+    {
+      "name": "system_cron",
+      "path": "evidence/evidence_20260919_215613/tasks/system_cron.txt",
+      "size": 1582,
+      "sha256": "22999eb2a0ad48de3d16766d3afea46d197d5eb4154748d814037f35dacd407e",
+      "timestamp": "2026-09-19T21:56:15.146589"
+    },
+    {
+      "name": "etc_crontab",
+      "path": "evidence/evidence_20260919_215613/tasks/etc_crontab.txt",
+      "size": 1042,
+      "sha256": "e25eb0e3303ea63ac7452139be788efa86d89a11005288e7150c0ac193d7e1f6",
+      "timestamp": "2026-09-19T21:56:15.147859"
+    },
+    {
+      "name": "cron_d",
+      "path": "evidence/evidence_20260919_215613/tasks/cron_d.txt",
+      "size": 215,
+      "sha256": "864cf48d579f41f7a14d823c865aeeb657fca498a462c49e3f649d81a71ba77e",
+      "timestamp": "2026-09-19T21:56:15.149331"
+    },
+    {
+      "name": "systemd_timers",
+      "path": "evidence/evidence_20260919_215613/tasks/systemd_timers.txt",
+      "size": 1286,
+      "sha256": "3664177edcecd1db5999ee5c74db94abe7d562e12daa679cc3e054e1b1138d1f",
+      "timestamp": "2026-09-19T21:56:15.156320"
+    },
+    {
+      "name": "recent_files",
+      "path": "evidence/evidence_20260919_215613/files/recent_files.txt",
+      "size": 10396,
+      "sha256": "7b82cde5f5e76aae2fc22c8eef6e1990ce779ba2dddd142d542b21acf41905ac",
+      "timestamp": "2026-09-19T21:56:17.536361"
+    },
+    {
+      "name": "tmp_files",
+      "path": "evidence/evidence_20260919_215613/files/tmp_files.txt",
+      "size": 2598,
+      "sha256": "ced94b80ec1f3c4cddac4817634422c0f691cb7709e0287f62e854528d6a524c",
+      "timestamp": "2026-09-19T21:56:17.538943"
+    },
+    {
+      "name": "var_tmp_files",
+      "path": "evidence/evidence_20260919_215613/files/var_tmp_files.txt",
+      "size": 1536,
+      "sha256": "da1673e4cce08a0d4c0a56dd0c517024e98aa8954f8772436584208739cf3207",
+      "timestamp": "2026-09-19T21:56:17.541111"
+    },
+    {
+      "name": "suid_binaries",
+      "path": "evidence/evidence_20260919_215613/files/suid_binaries.txt",
+      "size": 387,
+      "sha256": "434b6aac43aa9e8fb6538f1e1b799f8e80443a899178d2634dbb6bb38f121599",
+      "timestamp": "2026-09-19T21:56:37.839497"
+    },
+    {
+      "name": "open_network_files",
+      "path": "evidence/evidence_20260919_215613/files/open_network_files.txt",
+      "size": 3699,
+      "sha256": "2e45773c2fdc47fd51c93807381481f0d360610981690b7e6d8689bd86209abd",
+      "timestamp": "2026-09-19T21:56:37.931687"
+    },
+    {
+      "name": "open_files",
+      "path": "evidence/evidence_20260919_215613/files/open_files.txt",
+      "size": 4874,
+      "sha256": "55337798530e412ad29ebcf5cb514bd4ac977a28a887745b2097392909e085fe",
+      "timestamp": "2026-09-19T21:56:38.173236"
+    },
+    {
+      "name": "login_history",
+      "path": "evidence/evidence_20260919_215613/login/login_history.txt",
+      "size": 28,
+      "sha256": "8c3d005fb5ecd4d9700c35e68bdc71aea27441e4c99fe2e2d685413ec5d235f8",
+      "timestamp": "2026-09-19T21:56:38.174605"
+    },
+    {
+      "name": "lastlog",
+      "path": "evidence/evidence_20260919_215613/login/lastlog.txt",
+      "size": 31,
+      "sha256": "b64b27aa7fdefe19341472e5e9c78f01f8d03f86157ac542bb8231b6b8d19390",
+      "timestamp": "2026-09-19T21:56:38.175337"
+    },
+    {
+      "name": "failed_logins",
+      "path": "evidence/evidence_20260919_215613/login/failed_logins.txt",
+      "size": 29,
+      "sha256": "aa695c4beef19c98c90f6606d89c261ed657010f4d256037a3aeff37abee4838",
+      "timestamp": "2026-09-19T21:56:38.176139"
+    }
+  ],
+  "iocs": [],
+  "hashes": {
+    "evidence/evidence_20260919_215613/system/kernel_info.txt": "e0fb34bb4bd997c476ffe8a46b209e0b30fb2d07161d6d3a3764138efcab2d8c",
+    "evidence/evidence_20260919_215613/system/os_info.txt": "043451fc50b1d0cda8920155027d657dd91c2939907332ab57d53b4e35521ae4",
+    "evidence/evidence_20260919_215613/system/uptime.txt": "78de5b74e69b50157b923d8e968248e784c61fb256c5c99572de58b0f38e28ca",
+    "evidence/evidence_20260919_215613/system/disk_usage.txt": "6d37cbbfb306fb0c7fcf5b180aa222b7eacd7ff554babb5809fa1ae656f56def",
+    "evidence/evidence_20260919_215613/system/memory_info.txt": "7504623e3a5163355df5e360c8a80b1eb07b64ddb29ea9c2b544b8ea97367a74",
+    "evidence/evidence_20260919_215613/system/kernel_modules.txt": "d6230a5966f1c851a18225938cba4a79e2da2fa25cc2cb8bd8ff2cf585e33f8b",
+    "evidence/evidence_20260919_215613/system/mounts.txt": "cae6f40d8a97f11082c38e6922dfceeefa010ef739f793b9556d32fc6495f2a9",
+    "evidence/evidence_20260919_215613/processes/process_list.txt": "df5ade108df0335cf8b8d70035dfb13cd893ddc3eee02dc46559561d1826a225",
+    "evidence/evidence_20260919_215613/processes/process_tree.txt": "94de67c39847ef749a8804c7b895cb39f2c556ed9bd29e8a56f98329daff02d2",
+    "evidence/evidence_20260919_215613/iocs/suspicious_processes.txt": "88f038bded0e6a54884ff34ce83b86e96912247afd9d665d02185f95ecc9269a",
+    "evidence/evidence_20260919_215613/network/network_connections.txt": "19a176b26f59da7c8379278e7a10e588fd84a509f278ed1785bde765db747ff5",
+    "evidence/evidence_20260919_215613/network/netstat.txt": "b02469cf2d91346a2715fd9d96b750da494c474dc3f547b00db4c6456ac98ab7",
+    "evidence/evidence_20260919_215613/network/network_interfaces.txt": "45f1237643a29391e8cea430a523caac5c686f1fde26322de8138ae7a3986232",
+    "evidence/evidence_20260919_215613/network/routing_table.txt": "f111773d9d102ec3e9deabade730fd570bde6ff04204c68b5e4a4314eb99067e",
+    "evidence/evidence_20260919_215613/network/arp_cache.txt": "9f6f78066b1eba1f069b2d4fce580513f1e61afb1304c67223d95165f4c123a4",
+    "evidence/evidence_20260919_215613/users/users.txt": "e617f10d0e3da49e925af9d0df92f783606e0e8f28f99180839bec4f3f5f617b",
+    "evidence/evidence_20260919_215613/users/shadow.txt": "7dbc4fe557aebbccad3008bd8f29d726f2f4842b21ffd819991deb4a477a8aa4",
+    "evidence/evidence_20260919_215613/users/groups.txt": "3adfc3ae2bc8fedfe25f0282a289d6c17f7c97957d3e8c7516326b25209b1a75",
+    "evidence/evidence_20260919_215613/users/logged_in_users.txt": "79f6679c8cc8863d36bf428a7c7a63fcef4bc325b0410d316709ee8755f4f7f6",
+    "evidence/evidence_20260919_215613/tasks/user_crontab.txt": "0231f8ba18f412cf547afde6fcaf37b6b6d85576489b5f1cac23924ae468ef5a",
+    "evidence/evidence_20260919_215613/tasks/system_cron.txt": "22999eb2a0ad48de3d16766d3afea46d197d5eb4154748d814037f35dacd407e",
+    "evidence/evidence_20260919_215613/tasks/etc_crontab.txt": "e25eb0e3303ea63ac7452139be788efa86d89a11005288e7150c0ac193d7e1f6",
+    "evidence/evidence_20260919_215613/tasks/cron_d.txt": "864cf48d579f41f7a14d823c865aeeb657fca498a462c49e3f649d81a71ba77e",
+    "evidence/evidence_20260919_215613/tasks/systemd_timers.txt": "3664177edcecd1db5999ee5c74db94abe7d562e12daa679cc3e054e1b1138d1f",
+    "evidence/evidence_20260919_215613/files/recent_files.txt": "7b82cde5f5e76aae2fc22c8eef6e1990ce779ba2dddd142d542b21acf41905ac",
+    "evidence/evidence_20260919_215613/files/tmp_files.txt": "ced94b80ec1f3c4cddac4817634422c0f691cb7709e0287f62e854528d6a524c",
+    "evidence/evidence_20260919_215613/files/var_tmp_files.txt": "da1673e4cce08a0d4c0a56dd0c517024e98aa8954f8772436584208739cf3207",
+    "evidence/evidence_20260919_215613/files/suid_binaries.txt": "434b6aac43aa9e8fb6538f1e1b799f8e80443a899178d2634dbb6bb38f121599",
+    "evidence/evidence_20260919_215613/files/open_network_files.txt": "2e45773c2fdc47fd51c93807381481f0d360610981690b7e6d8689bd86209abd",
+    "evidence/evidence_20260919_215613/files/open_files.txt": "55337798530e412ad29ebcf5cb514bd4ac977a28a887745b2097392909e085fe",
+    "evidence/evidence_20260919_215613/login/login_history.txt": "8c3d005fb5ecd4d9700c35e68bdc71aea27441e4c99fe2e2d685413ec5d235f8",
+    "evidence/evidence_20260919_215613/login/lastlog.txt": "b64b27aa7fdefe19341472e5e9c78f01f8d03f86157ac542bb8231b6b8d19390",
+    "evidence/evidence_20260919_215613/login/failed_logins.txt": "aa695c4beef19c98c90f6606d89c261ed657010f4d256037a3aeff37abee4838"
+  }
+}

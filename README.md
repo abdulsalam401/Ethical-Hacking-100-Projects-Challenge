@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Progress-51%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
+  <img src="https://img.shields.io/badge/Progress-53%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
 </p>
 
 <p align="center"><b>Hands-on cybersecurity projects for practical ethical hacking and defensive security learning by <a href="https://salamcs.tech">Abdul Salam</a>.</b></p>
@@ -111,6 +111,8 @@ Each project focuses on real-world cybersecurity disciplines:
 | 49 | **Phishing Campaign Detector** | Email Security | RFC 822 EML parser, SPF/DKIM/DMARC audit, brand typosquatting, URL analysis, risk scoring | [Explore](./Project_46_Phishing_Campaign_Detector) |
 | 50 | **AWS CloudTrail Analyzer** | Cloud Security & Detection | Multi-event CloudTrail parsing, IAM privilege escalation, root activity, S3 exposure | [Explore](./Project_47_AWS_CloudTrail_Analyzer) |
 | 51 | **Windows Event Log Parser** | System Forensics & SIEM | Windows Security log analysis (JSON/CSV), brute force (4625), process creation (4688) | [Explore](./Project_48_Windows_Event_Log_Parser) |
+| 52 | **Network Baselining Tool** | Network Defense & Anomaly | Traffic baselining, protocol/port anomaly detection, volume spike alerts, HTML reporting | [Explore](./Project_49_Network_Baselining_Tool) |
+| 53 | **Incident Response Automation Framework** | Digital Forensics & IR | 🎯 Milestone 50: Live evidence collection, SHA-256 chain of custody, IOC triage, HTML report | [Explore](./Project_50_Incident_Response_Automation_Framework) |
 
 ---
 
@@ -148,7 +150,7 @@ If you are exploring the repository for structured learning, follow this recomme
 
 ### 🔹 Phase 1: Network Fundamentals & Traffic Inspection
 Master packet capture, protocol dissection, and network boundary analysis:
-- **Projects**: [01: Packet Sniffer](./Project_01_Packet_Sniffer) • [02: Port Scanner](./Project_02_Port_Scanner) • [03: ARP Spoof Detector](./Project_03_arpspoof%20detector) • [12: Network Scanner](./Project_12_Network_Scanner) • [13: Deauth Detector](./Project_13_Deauth_Detector) • [14: Packet Crafting](./Project_14_Packet_Crafting_Engine) • [26: Multi-Threaded Scanner](./Project_26_Multi-Threaded_Port_Scanner) • [39: Traffic Analyzer](./Project_39_Network_Trafic_Analyzer)
+- **Projects**: [01: Packet Sniffer](./Project_01_Packet_Sniffer) • [02: Port Scanner](./Project_02_Port_Scanner) • [03: ARP Spoof Detector](./Project_03_arpspoof%20detector) • [12: Network Scanner](./Project_12_Network_Scanner) • [13: Deauth Detector](./Project_13_Deauth_Detector) • [14: Packet Crafting](./Project_14_Packet_Crafting_Engine) • [26: Multi-Threaded Scanner](./Project_26_Multi-Threaded_Port_Scanner) • [39: Traffic Analyzer](./Project_39_Network_Trafic_Analyzer) • [49: Network Baselining Tool](./Project_49_Network_Baselining_Tool)
 
 ### 🔹 Phase 2: Web Application Security & API Defense
 Understand HTTP mechanics, injection vulnerabilities, web application firewalls, and cache manipulation:
@@ -156,7 +158,7 @@ Understand HTTP mechanics, injection vulnerabilities, web application firewalls,
 
 ### 🔹 Phase 3: Host Forensics, System Monitoring & Binary Analysis
 Analyze process execution, inspect volatile memory, detect API manipulation, and parse compiled binaries:
-- **Projects**: [16: Process Monitor & Anti-Debug](./Project_16_Process_Monitor_And_Anti-Debugging_Detector) • [18: Steganography](./Project_18_Steganography_Tool) • [19: Memory Forensics](./Project_19_Memory_Forensics_Analyzer) • [20: Buffer Overflow](./Project_20_Binary_Exploitation—Simple_Buffer_Overflow) • [21: API Hooking Detector](./Project_21_API_Hooking_Detecter) • [27: File Integrity Monitor](./Project_27_File_Integrity_Monitor) • [35: PE/ELF Analyzer](./Project_35_PE_ELF_Analysis_Tool) • [48: Windows Event Log Parser](./Project_48_Windows_Event_Log_Parser)
+- **Projects**: [16: Process Monitor & Anti-Debug](./Project_16_Process_Monitor_And_Anti-Debugging_Detector) • [18: Steganography](./Project_18_Steganography_Tool) • [19: Memory Forensics](./Project_19_Memory_Forensics_Analyzer) • [20: Buffer Overflow](./Project_20_Binary_Exploitation—Simple_Buffer_Overflow) • [21: API Hooking Detector](./Project_21_API_Hooking_Detecter) • [27: File Integrity Monitor](./Project_27_File_Integrity_Monitor) • [35: PE/ELF Analyzer](./Project_35_PE_ELF_Analysis_Tool) • [48: Windows Event Log Parser](./Project_48_Windows_Event_Log_Parser) • [50: Incident Response Framework](./Project_50_Incident_Response_Automation_Framework)
 
 ### 🔹 Phase 4: Offensive Simulation, Malware & Social Engineering
 Safely study adversary techniques, command-and-control architectures, credential harvesting, and phishing:

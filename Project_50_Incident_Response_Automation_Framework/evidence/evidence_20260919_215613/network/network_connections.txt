@@ -1,0 +1,9 @@
+Netid State  Recv-Q Send-Q                     Local Address:Port  Peer Address:PortProcess
+udp   UNCONN 0      0                            224.0.0.251:5353       0.0.0.0:*    users:(("brave",pid=23124,fd=31))
+udp   UNCONN 0      0                            224.0.0.251:5353       0.0.0.0:*    users:(("brave",pid=23124,fd=85))
+udp   UNCONN 0      0                            224.0.0.251:5353       0.0.0.0:*    users:(("brave",pid=23124,fd=68))
+udp   UNCONN 0      0                                0.0.0.0:41292      0.0.0.0:*    users:(("kdeconnectd",pid=2616,fd=28))
+udp   UNCONN 0      0      [fe80::ea09:4542:8893:91fc]%wlan0:546           [::]:*    users:(("NetworkManager",pid=717,fd=25))
+udp   UNCONN 0      0                                      *:42031            *:*    users:(("kdeconnectd",pid=2616,fd=29))
+udp   UNCONN 0      0                                      *:1716             *:*    users:(("kdeconnectd",pid=2616,fd=25))
+tcp   LISTEN 0      50                                     *:1716             *:*    users:(("kdeconnectd",pid=2616,fd=27))
