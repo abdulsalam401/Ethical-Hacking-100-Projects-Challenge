@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cloud Security Posture Assessment Report</title>
+    <style>
+        body {font-family:'Segoe UI',sans-serif;background:#1a1a2e;color:#e0e0e0;padding:20px;}
+        .container {max-width:1200px;margin:0 auto;}
+        .header {background:linear-gradient(135deg,#16213e,#0f3460);padding:30px;border-radius:10px;margin-bottom:20px;}
+        .header h1 {color:#00d4ff;}
+        .header .warning {color:#ff4444;font-weight:bold;}
+        .section {background:#2d2d44;padding:20px;border-radius:10px;margin:15px 0;}
+        .section h2 {color:#00d4ff;border-bottom:1px solid #3d3d5a;padding-bottom:10px;}
+        .stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px;margin:20px 0;}
+        .stat-card {background:#2d2d44;padding:20px;border-radius:10px;text-align:center;}
+        .stat-card .number {font-size:32px;font-weight:bold;color:#00d4ff;}
+        .stat-card .label {color:#888;font-size:12px;margin-top:5px;}
+        .stat-card.critical .number {color:#ff0040;}
+        .stat-card.high .number {color:#ff4444;}
+        .stat-card.medium .number {color:#ffa500;}
+        .stat-card.good .number {color:#00ff88;}
+        .finding {background:#2d2d44;padding:15px;margin:10px 0;border-radius:8px;border-left:4px solid #ffa500;}
+        .finding.critical {border-color:#ff0040;}
+        .finding.high {border-color:#ff4444;}
+        .finding.medium {border-color:#ffa500;}
+        .finding .title {color:#00d4ff;font-weight:bold;}
+        .finding .sev {font-weight:bold;}
+        .sev-critical {color:#ff0040;}
+        .sev-high {color:#ff4444;}
+        .sev-medium {color:#ffa500;}
+        .finding .cis {font-size:12px;color:#888;}
+        .finding .resource {font-family:monospace;font-size:12px;color:#ffa500;}
+        .finding .remediation {font-size:12px;color:#888;background:#1a1a3e;padding:8px;border-radius:4px;margin-top:5px;}
+        .defense {background:#0f3460;padding:15px;border-radius:8px;margin-top:20px;}
+        .defense h3 {color:#00d4ff;}
+        .defense td {color:#ccc;padding:5px;}
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>☁️ Cloud Security Posture Assessment</h1>
+        <p class="warning">⚠️ EDUCATIONAL USE ONLY ⚠️</p>
+        <p>Generated: 2026-09-28 22:13:16</p>
+        <p>Mode: SIMULATION</p>
+        <p>Total Checks: 14 | Failed: 14</p>
+    </div>
+    
+    <div class="stats">
+        <div class="stat-card critical">
+            <div class="number">6</div>
+            <div class="label">Critical</div>
+        </div>
+        <div class="stat-card high">
+            <div class="number">5</div>
+            <div class="label">High</div>
+        </div>
+        <div class="stat-card medium">
+            <div class="number">3</div>
+            <div class="label">Medium</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">0</div>
+            <div class="label">Low</div>
+        </div>
+        <div class="stat-card good">
+            <div class="number">0</div>
+            <div class="label">Passed</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📊 CIS Benchmark Summary</h2>
+        <table style="width:100%;border-collapse:collapse;">
+            <tr><th style="color:#00d4ff;text-align:left;padding:10px;">CIS Control</th><th style="color:#00d4ff;text-align:left;padding:10px;">Findings</th></tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 1.14 - Ensure access keys are rotated every 90 days or less</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">2</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 1.2 - Ensure MFA is enabled for all IAM users</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 1.5 - Ensure MFA is enabled for the root user</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 1.8 - Ensure IAM password policy requires minimum length of 14 or greater</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 1.9 - Ensure IAM password policy requires at least one symbol</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 2.1.1 - Ensure S3 bucket encryption is enabled</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 2.1.2 - Ensure S3 bucket logging is enabled</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 2.1.3 - Ensure S3 bucket versioning is enabled</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 2.1.4 - Ensure S3 bucket public access is blocked</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">2</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 4.1 - Ensure no security groups allow ingress from 0.0.0.0/0 to port 22</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 4.2 - Ensure no security groups allow ingress from 0.0.0.0/0 to port 3389</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS 4.3 - Ensure no security groups allow ingress from 0.0.0.0/0 to all ports</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>⚠️ Findings</h2>
+        <div class="finding critical">
+            <div>
+                <span class="title">Root Account MFA Disabled</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">The root account does not have MFA enabled. This is a critical security risk.</div>
+            <div class="cis">🔗 CIS 1.5 - Ensure MFA is enabled for the root user</div>
+            <div class="resource">📦 Root Account</div>
+            <div class="remediation">🛠️ Enable MFA for the root account immediately in IAM console.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">S3 Bucket Publicly Accessible</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Bucket "sensitive-data-bucket" has public access enabled.</div>
+            <div class="cis">🔗 CIS 2.1.4 - Ensure S3 bucket public access is blocked</div>
+            <div class="resource">📦 S3 Bucket: sensitive-data-bucket</div>
+            <div class="remediation">🛠️ Enable "Block all public access" on the S3 bucket.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">S3 Bucket Publicly Accessible</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Bucket "backup-bucket-2024" has public access enabled.</div>
+            <div class="cis">🔗 CIS 2.1.4 - Ensure S3 bucket public access is blocked</div>
+            <div class="resource">📦 S3 Bucket: backup-bucket-2024</div>
+            <div class="remediation">🛠️ Enable "Block all public access" on the S3 bucket.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">SSH Open to 0.0.0.0/0</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Security group "sg-web-server" allows SSH (22) from 0.0.0.0/0.</div>
+            <div class="cis">🔗 CIS 4.1 - Ensure no security groups allow ingress from 0.0.0.0/0 to port 22</div>
+            <div class="resource">📦 Security Group: sg-web-server (22/tcp)</div>
+            <div class="remediation">🛠️ Restrict SSH access to known IP ranges only.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">RDP Open to 0.0.0.0/0</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Security group "sg-windows" allows RDP (3389) from 0.0.0.0/0.</div>
+            <div class="cis">🔗 CIS 4.2 - Ensure no security groups allow ingress from 0.0.0.0/0 to port 3389</div>
+            <div class="resource">📦 Security Group: sg-windows (3389/tcp)</div>
+            <div class="remediation">🛠️ Restrict RDP access to known IP ranges only.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">All Ports Open to 0.0.0.0/0</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Security group "sg-misconfigured" allows all traffic from 0.0.0.0/0.</div>
+            <div class="cis">🔗 CIS 4.3 - Ensure no security groups allow ingress from 0.0.0.0/0 to all ports</div>
+            <div class="resource">📦 Security Group: sg-misconfigured (0-65535)</div>
+            <div class="remediation">🛠️ Restrict security group rules to specific ports and IP ranges.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Access Key Older Than 90 Days</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">User "john.doe" has an access key that is 120 days old.</div>
+            <div class="cis">🔗 CIS 1.14 - Ensure access keys are rotated every 90 days or less</div>
+            <div class="resource">📦 IAM User: john.doe (Key: AKIA****EXAMPLE)</div>
+            <div class="remediation">🛠️ Rotate access keys every 90 days. Deactivate old keys.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Access Key Older Than 90 Days</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">User "dev.service" has an access key that is 365 days old.</div>
+            <div class="cis">🔗 CIS 1.14 - Ensure access keys are rotated every 90 days or less</div>
+            <div class="resource">📦 IAM User: dev.service (Key: AKIA****EXAMPLE2)</div>
+            <div class="remediation">🛠️ Rotate access keys every 90 days. Deactivate old keys.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Weak Password Policy</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Password policy does not require minimum length of 14 characters.</div>
+            <div class="cis">🔗 CIS 1.8 - Ensure IAM password policy requires minimum length of 14 or greater</div>
+            <div class="resource">📦 IAM Password Policy</div>
+            <div class="remediation">🛠️ Set password policy: Minimum length 14, require uppercase, lowercase, numbers, symbols.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Users Without MFA</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Users without MFA enabled: admin.user, developer, contractor</div>
+            <div class="cis">🔗 CIS 1.2 - Ensure MFA is enabled for all IAM users</div>
+            <div class="resource">📦 IAM Users</div>
+            <div class="remediation">🛠️ Enable MFA for all IAM users, especially those with console access.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">S3 Bucket Encryption Disabled</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Bucket "logs-bucket" does not have default encryption enabled.</div>
+            <div class="cis">🔗 CIS 2.1.1 - Ensure S3 bucket encryption is enabled</div>
+            <div class="resource">📦 S3 Bucket: logs-bucket</div>
+            <div class="remediation">🛠️ Enable default encryption (AES-256 or AWS-KMS) on the S3 bucket.</div>
+        </div>
+        <div class="finding medium">
+            <div>
+                <span class="title">Weak Password Policy</span>
+                <span class="sev sev-medium">[MEDIUM]</span>
+            </div>
+            <div style="color:#ccc;">Password policy does not require symbols.</div>
+            <div class="cis">🔗 CIS 1.9 - Ensure IAM password policy requires at least one symbol</div>
+            <div class="resource">📦 IAM Password Policy</div>
+            <div class="remediation">🛠️ Require at least one symbol in password policy.</div>
+        </div>
+        <div class="finding medium">
+            <div>
+                <span class="title">S3 Bucket Versioning Disabled</span>
+                <span class="sev sev-medium">[MEDIUM]</span>
+            </div>
+            <div style="color:#ccc;">Bucket "data-bucket" does not have versioning enabled.</div>
+            <div class="cis">🔗 CIS 2.1.3 - Ensure S3 bucket versioning is enabled</div>
+            <div class="resource">📦 S3 Bucket: data-bucket</div>
+            <div class="remediation">🛠️ Enable versioning on the S3 bucket to protect against accidental deletion.</div>
+        </div>
+        <div class="finding medium">
+            <div>
+                <span class="title">S3 Bucket Logging Disabled</span>
+                <span class="sev sev-medium">[MEDIUM]</span>
+            </div>
+            <div style="color:#ccc;">Bucket "data-bucket" does not have access logging enabled.</div>
+            <div class="cis">🔗 CIS 2.1.2 - Ensure S3 bucket logging is enabled</div>
+            <div class="resource">📦 S3 Bucket: data-bucket</div>
+            <div class="remediation">🛠️ Enable access logging on the S3 bucket.</div>
+        </div>
+    </div>
+    
+    <div class="section defense">
+        <h3>🛡️ Defenses Against Cloud Misconfigurations</h3>
+        <table>
+            <tr><th>Defense</th><th>Description</th></tr>
+            <tr><td>Enable MFA Everywhere</td><td>Root and all IAM users must have MFA</td></tr>
+            <tr><td>Rotate Access Keys</td><td>Every 90 days maximum</td></tr>
+            <tr><td>Block Public S3 Access</td><td>Enable at account and bucket level</td></tr>
+            <tr><td>Enable Encryption</td><td>At rest and in transit</td></tr>
+            <tr><td>Restrict Security Groups</td><td>No 0.0.0.0/0 rules for management ports</td></tr>
+            <tr><td>AWS Config Rules</td><td>Continuous compliance monitoring</td></tr>
+            <tr><td>Security Hub</td><td>Aggregate findings across services</td></tr>
+        </table>
+    </div>
+    
+    <div style="text-align:center;color:#666;margin-top:30px;font-size:12px;">
+        <p>Generated by Cloud Security Posture Checker | 100 Ethical Hacking Projects</p>
+        <p>⚠️ For Educational Purposes Only ⚠️</p>
+    </div>
+</div>
+</body>
+</html>
