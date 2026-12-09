@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: web-app
+  template:
+    metadata:
+      labels:
+        app: web-app
+    spec:
+      # BAD: Host network
+      hostNetwork: true
+      # BAD: Host PID
+      hostPID: true
+      containers:
+      - name: app
+        image: nginx:latest
+        # BAD: Privileged
+        securityContext:
+          privileged: true
+          # BAD: Dangerous capability
+          capabilities:
+            add:
+              - CAP_SYS_ADMIN
+        # BAD: No resource limits
+        resources: {}
+        env:
+        - name: DB_PASSWORD
+          value: "SuperSecret123!"
+        volumeMounts:
+        - name: host-data
+          mountPath: /host
+      volumes:
+      # BAD: hostPath mount
+      - name: host-data
+        hostPath:
+          path: /var/lib/docker
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: web-service
+spec:
+  # BAD: NodePort
+  type: NodePort
+  selector:
+    app: web-app
+  ports:
+  - port: 80
+    targetPort: 80
+    nodePort: 30080

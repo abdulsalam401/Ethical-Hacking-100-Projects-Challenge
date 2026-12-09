@@ -1,0 +1,10 @@
+{
+  "dc-01.corp.local": "critical",
+  "db-prod-01.corp.local": "critical",
+  "fs-01.corp.local": "high",
+  "ws-fin-014.corp.local": "high",
+  "ws-fin-022.corp.local": "medium",
+  "ws-hr-003.corp.local": "low",
+  "vpn-gw-01.corp.local": "high",
+  "jump-01.corp.local": "high"
+}

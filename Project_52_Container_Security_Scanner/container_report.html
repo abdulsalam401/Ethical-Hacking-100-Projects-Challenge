@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Container Security Assessment Report</title>
+    <style>
+        body {font-family:'Segoe UI',sans-serif;background:#1a1a2e;color:#e0e0e0;padding:20px;}
+        .container {max-width:1200px;margin:0 auto;}
+        .header {background:linear-gradient(135deg,#16213e,#0f3460);padding:30px;border-radius:10px;margin-bottom:20px;}
+        .header h1 {color:#00d4ff;}
+        .header .warning {color:#ff4444;font-weight:bold;}
+        .section {background:#2d2d44;padding:20px;border-radius:10px;margin:15px 0;}
+        .section h2 {color:#00d4ff;border-bottom:1px solid #3d3d5a;padding-bottom:10px;}
+        .stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px;margin:20px 0;}
+        .stat-card {background:#2d2d44;padding:20px;border-radius:10px;text-align:center;}
+        .stat-card .number {font-size:32px;font-weight:bold;color:#00d4ff;}
+        .stat-card .label {color:#888;font-size:12px;margin-top:5px;}
+        .stat-card.critical .number {color:#ff0040;}
+        .stat-card.high .number {color:#ff4444;}
+        .stat-card.medium .number {color:#ffa500;}
+        .stat-card.good .number {color:#00ff88;}
+        .finding {background:#2d2d44;padding:15px;margin:10px 0;border-radius:8px;border-left:4px solid #ffa500;}
+        .finding.critical {border-color:#ff0040;}
+        .finding.high {border-color:#ff4444;}
+        .finding.medium {border-color:#ffa500;}
+        .finding .title {color:#00d4ff;font-weight:bold;}
+        .finding .sev {font-weight:bold;}
+        .sev-critical {color:#ff0040;}
+        .sev-high {color:#ff4444;}
+        .sev-medium {color:#ffa500;}
+        .finding .cis {font-size:12px;color:#888;}
+        .finding .resource {font-family:monospace;font-size:12px;color:#ffa500;}
+        .finding .remediation {font-size:12px;color:#888;background:#1a1a3e;padding:8px;border-radius:4px;margin-top:5px;}
+        .defense {background:#0f3460;padding:15px;border-radius:8px;margin-top:20px;}
+        .defense h3 {color:#00d4ff;}
+        .defense td {color:#ccc;padding:5px;}
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🐳 Container Security Assessment</h1>
+        <p class="warning">⚠️ EDUCATIONAL USE ONLY ⚠️</p>
+        <p>Generated: 2026-10-05 22:22:34</p>
+        <p>Mode: SIMULATION</p>
+        <p>Total Checks: 18 | Failed: 18</p>
+    </div>
+    
+    <div class="stats">
+        <div class="stat-card critical">
+            <div class="number">6</div>
+            <div class="label">Critical</div>
+        </div>
+        <div class="stat-card high">
+            <div class="number">10</div>
+            <div class="label">High</div>
+        </div>
+        <div class="stat-card medium">
+            <div class="number">2</div>
+            <div class="label">Medium</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">0</div>
+            <div class="label">Low</div>
+        </div>
+        <div class="stat-card good">
+            <div class="number">0</div>
+            <div class="label">Passed</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📊 CIS Benchmark Summary</h2>
+        <table style="width:100%;border-collapse:collapse;">
+            <tr><th style="color:#00d4ff;text-align:left;padding:10px;">CIS Control</th><th style="color:#00d4ff;text-align:left;padding:10px;">Findings</th></tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 2.1 - Restrict containers from running privileged</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 2.2 - Restrict containers from acquiring new privileges</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 2.3 - Restrict network exposure</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 2.4 - Use secrets management</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 4.1 - Ensure a user for the container has been created</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 4.1 - Image Vulnerabilities</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">5</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 4.10 - Ensure secrets are not stored in Dockerfiles</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 4.6 - Ensure SSH is not run within containers</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS Docker 5.12 - Ensure the container's root filesystem is mounted as read only</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS K8s 5.2.1 - Minimize admission of privileged containers</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS K8s 5.2.2 - Minimize admission of containers with hostNetwork</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS K8s 5.2.4 - Minimize admission of containers with hostPath volumes</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS K8s 5.2.6 - Minimize admission of root containers</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">CIS K8s 5.4.1 - Ensure resource limits are set</td>
+                <td style="padding:10px;border-bottom:1px solid #3d3d5a;">1</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>⚠️ Findings</h2>
+        <div class="finding critical">
+            <div>
+                <span class="title">Vulnerable Package: log4j 2.14.1</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">CVE-2021-44228 (CVSS: 10.0) found in log4j 2.14.1.</div>
+            <div class="cis">🔗 CIS Docker 4.1 - Image Vulnerabilities</div>
+            <div class="resource">📦 Image: nginx:latest (log4j:2.14.1)</div>
+            <div class="remediation">🛠️ Update log4j to latest patched version.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">Vulnerable Package: spring-core 5.3.0</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">CVE-2022-22965 (CVSS: 9.8) found in spring-core 5.3.0.</div>
+            <div class="cis">🔗 CIS Docker 4.1 - Image Vulnerabilities</div>
+            <div class="resource">📦 Image: nginx:latest (spring-core:5.3.0)</div>
+            <div class="remediation">🛠️ Update spring-core to latest patched version.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">Hardcoded Secret in Image Layer</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">AWS Access Key found in layer of nginx:latest.</div>
+            <div class="cis">🔗 CIS Docker 4.10 - Ensure secrets are not stored in Dockerfiles</div>
+            <div class="resource">📦 Image: nginx:latest (Layer: ADD . /app)</div>
+            <div class="remediation">🛠️ Use Docker secrets or environment variables at runtime.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">Privileged Container</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Container "app" in Deployment/web-app runs privileged.</div>
+            <div class="cis">🔗 CIS K8s 5.2.1 - Minimize admission of privileged containers</div>
+            <div class="resource">📦 Deployment: web-app/app</div>
+            <div class="remediation">🛠️ Remove "privileged: true" from securityContext.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">Privileged Container Running</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Container "k8s_app" is running privileged.</div>
+            <div class="cis">🔗 CIS Docker 2.1 - Restrict containers from running privileged</div>
+            <div class="resource">📦 Container: k8s_app</div>
+            <div class="remediation">🛠️ Remove --privileged flag.</div>
+        </div>
+        <div class="finding critical">
+            <div>
+                <span class="title">Secret in Environment Variable: AWS_SECRET_KEY</span>
+                <span class="sev sev-critical">[CRITICAL]</span>
+            </div>
+            <div style="color:#ccc;">Container "app" has AWS Secret Key in env var AWS_SECRET_KEY.</div>
+            <div class="cis">🔗 CIS Docker 2.4 - Use secrets management</div>
+            <div class="resource">📦 Container: app (Env: AWS_SECRET_KEY)</div>
+            <div class="remediation">🛠️ Use Docker secrets or external secret store.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Vulnerable Package: curl 7.88.0</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">CVE-2023-38545 (CVSS: 8.8) found in curl 7.88.0.</div>
+            <div class="cis">🔗 CIS Docker 4.1 - Image Vulnerabilities</div>
+            <div class="resource">📦 Image: nginx:latest (curl:7.88.0)</div>
+            <div class="remediation">🛠️ Update curl to latest patched version.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Vulnerable Package: glibc 2.35</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">CVE-2023-4911 (CVSS: 7.8) found in glibc 2.35.</div>
+            <div class="cis">🔗 CIS Docker 4.1 - Image Vulnerabilities</div>
+            <div class="resource">📦 Image: nginx:latest (glibc:2.35)</div>
+            <div class="remediation">🛠️ Update glibc to latest patched version.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Vulnerable Package: openssl 1.1.1</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">CVE-2022-0778 (CVSS: 7.5) found in openssl 1.1.1.</div>
+            <div class="cis">🔗 CIS Docker 4.1 - Image Vulnerabilities</div>
+            <div class="resource">📦 Image: nginx:latest (openssl:1.1.1)</div>
+            <div class="remediation">🛠️ Update openssl to latest patched version.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Container Runs as Root</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Image "nginx:latest" runs as root user.</div>
+            <div class="cis">🔗 CIS Docker 4.1 - Ensure a user for the container has been created</div>
+            <div class="resource">📦 Image: nginx:latest</div>
+            <div class="remediation">🛠️ Add "USER nonroot" to Dockerfile.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Sensitive Port Exposed</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Image "nginx:latest" exposes SSH port 22.</div>
+            <div class="cis">🔗 CIS Docker 4.6 - Ensure SSH is not run within containers</div>
+            <div class="resource">📦 Image: nginx:latest (Port: 22/tcp)</div>
+            <div class="remediation">🛠️ Remove SSH from container image.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">HostPath Mount</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Volume "host-data" uses hostPath: /var/lib/docker</div>
+            <div class="cis">🔗 CIS K8s 5.2.4 - Minimize admission of containers with hostPath volumes</div>
+            <div class="resource">📦 Deployment: web-app (Volume: host-data)</div>
+            <div class="remediation">🛠️ Use persistent volume claims instead of hostPath.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Container May Run as Root</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Container "app" does not set runAsNonRoot.</div>
+            <div class="cis">🔗 CIS K8s 5.2.6 - Minimize admission of root containers</div>
+            <div class="resource">📦 Deployment: web-app/app</div>
+            <div class="remediation">🛠️ Set "securityContext.runAsNonRoot: true".</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Host Network Enabled</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Pod in Deployment/web-app uses host network.</div>
+            <div class="cis">🔗 CIS K8s 5.2.2 - Minimize admission of containers with hostNetwork</div>
+            <div class="resource">📦 Deployment: web-app</div>
+            <div class="remediation">🛠️ Remove "hostNetwork: true" from pod spec.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Dangerous Capability Added: CAP_SYS_ADMIN</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Container "db" has capability CAP_SYS_ADMIN added.</div>
+            <div class="cis">🔗 CIS Docker 2.2 - Restrict containers from acquiring new privileges</div>
+            <div class="resource">📦 Container: db</div>
+            <div class="remediation">🛠️ Remove --cap-add=CAP_SYS_ADMIN flag.</div>
+        </div>
+        <div class="finding high">
+            <div>
+                <span class="title">Container Port Exposed on All Interfaces</span>
+                <span class="sev sev-high">[HIGH]</span>
+            </div>
+            <div style="color:#ccc;">Container "web" binds port 80/tcp to 0.0.0.0.</div>
+            <div class="cis">🔗 CIS Docker 2.3 - Restrict network exposure</div>
+            <div class="resource">📦 Container: web (80/tcp)</div>
+            <div class="remediation">🛠️ Bind to 127.0.0.1 instead of 0.0.0.0.</div>
+        </div>
+        <div class="finding medium">
+            <div>
+                <span class="title">Writable Root Filesystem</span>
+                <span class="sev sev-medium">[MEDIUM]</span>
+            </div>
+            <div style="color:#ccc;">Image "nginx:latest" has writable root filesystem.</div>
+            <div class="cis">🔗 CIS Docker 5.12 - Ensure the container's root filesystem is mounted as read only</div>
+            <div class="resource">📦 Image: nginx:latest</div>
+            <div class="remediation">🛠️ Add "read_only: true" to container runtime config.</div>
+        </div>
+        <div class="finding medium">
+            <div>
+                <span class="title">No Resource Limits</span>
+                <span class="sev sev-medium">[MEDIUM]</span>
+            </div>
+            <div style="color:#ccc;">Container "app" in Deployment/web-app has no CPU/memory limits.</div>
+            <div class="cis">🔗 CIS K8s 5.4.1 - Ensure resource limits are set</div>
+            <div class="resource">📦 Deployment: web-app/app</div>
+            <div class="remediation">🛠️ Set "resources.limits.cpu" and "resources.limits.memory".</div>
+        </div>
+    </div>
+    
+    <div class="section defense">
+        <h3>🛡️ Defenses Against Container Escapes</h3>
+        <table>
+            <tr><th>Defense</th><th>Description</th></tr>
+            <tr><td>Run as Non-Root</td><td>Always set USER in Dockerfile and runAsNonRoot in K8s</td></tr>
+            <tr><td>Read-Only Filesystem</td><td>Set readOnlyRootFilesystem: true</td></tr>
+            <tr><td>Drop Capabilities</td><td>Drop ALL, add only required</td></tr>
+            <tr><td>No Privileged Containers</td><td>Never use --privileged</td></tr>
+            <tr><td>Avoid hostPath</td><td>Use PVCs instead of hostPath</td></tr>
+            <tr><td>Resource Limits</td><td>Set CPU/memory limits on all containers</td></tr>
+            <tr><td>Network Policies</td><td>Implement K8s NetworkPolicies</td></tr>
+            <tr><td>Image Scanning</td><td>Scan images for CVEs before deployment</td></tr>
+        </table>
+    </div>
+    
+    <div style="text-align:center;color:#666;margin-top:30px;font-size:12px;">
+        <p>Generated by Container Security Scanner | 100 Ethical Hacking Projects</p>
+        <p>⚠️ For Educational Purposes Only ⚠️</p>
+    </div>
+</div>
+</body>
+</html>

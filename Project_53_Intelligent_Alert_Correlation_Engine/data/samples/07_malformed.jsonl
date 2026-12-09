@@ -1,0 +1,7 @@
+{"source":"windows_security","record":{"EventID":4625,"TimeCreated":"2026-12-08T05:00:00.000Z","Computer":"ws-fin-014.corp.local","TargetUserName":"j.rivera","TargetDomainName":"CORP","IpAddress":"203.0.113.44"}}
+{"source":"windows_security","record":{"EventID":4625,"TimeCreated":"not-a-timestamp","Computer":"ws-fin-014.corp.local","TargetUserName":"j.rivera","IpAddress":"203.0.113.44"}}
+{"source":"windows_security","record":{"EventID":9999,"TimeCreated":"2026-12-08T05:01:00.000Z","Computer":"ws-fin-014.corp.local"}}
+{"source":"windows_security","record":{"EventID":4625,"TimeCreated":"2026-12-08T05:02:00.000Z","TargetUserName":"j.rivera"}}
+{"source":"active_directory","record":{"EventID":4624,"TimeCreated":"2026-12-08T05:03:00.000Z","Computer":"ws-fin-014.corp.local"}}
+{"source":"network_ids","record":{"timestamp":"2026-12-08T05:04:00.000Z","sensor":"ids-01","src_ip":"999.1.1.1","dst_ip":"10.20.4.11","dst_host":"ws-fin-014.corp.local","signature":"bad ip test","severity":2}}
+not json at all

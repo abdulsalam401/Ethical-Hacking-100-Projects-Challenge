@@ -1,0 +1,4 @@
+{"source":"windows_security","record":{"EventID":4672,"TimeCreated":"2026-12-08T11:20:44.019Z","Computer":"DC-01.corp.local","Channel":"Security","TargetUserName":"svc_backup","TargetDomainName":"CORP","IpAddress":"10.20.1.44"}}
+{"source":"windows_security","record":{"EventID":4728,"TimeCreated":"2026-12-08T11:21:07.663Z","Computer":"DC-01.corp.local","Channel":"Security","TargetUserName":"svc_backup","TargetDomainName":"CORP","IpAddress":"10.20.1.44"}}
+{"source":"windows_security","record":{"EventID":4732,"TimeCreated":"2026-12-08T11:21:39.208Z","Computer":"DC-01.corp.local","Channel":"Security","TargetUserName":"svc_backup","TargetDomainName":"CORP","IpAddress":"10.20.1.44"}}
+{"source":"windows_security","record":{"EventID":4672,"TimeCreated":"2026-12-08T11:22:02.884Z","Computer":"DC-01.corp.local","Channel":"Security","TargetUserName":"svc_backup","TargetDomainName":"CORP","IpAddress":"10.20.1.44"}}
