@@ -1,0 +1,28 @@
+{
+  "window_minutes": 15,
+  "brute_force_min_failures": 5,
+  "spray_min_users": 8,
+  "spray_max_attempts_per_user": 3,
+  "success_after_failures_min": 3,
+  "impossible_travel_kmh": 900,
+  "impossible_travel_min_km": 500,
+  "unusual_time_tolerance_hours": 4.0,
+  "unusual_time_min_resultant": 0.5,
+  "min_baseline_samples": 20,
+  "suppression_minutes": 30,
+  "weights": {
+    "brute_force": 30,
+    "password_spray": 35,
+    "success_after_failures": 25,
+    "impossible_travel": 40,
+    "unusual_time": 10,
+    "new_device": 15,
+    "new_ip": 10,
+    "unusual_country": 20
+  },
+  "severity_bands": {
+    "medium": 25,
+    "high": 50,
+    "critical": 75
+  }
+}

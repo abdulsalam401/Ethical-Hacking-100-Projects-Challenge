@@ -1,0 +1,12 @@
+{
+  "trusted_cidrs": ["10.8.0.0/24", "10.20.0.0/16"],
+  "users": {
+    "svc_backup": {
+      "always_trusted": true
+    },
+    "t.bauer": {
+      "trusted_countries": ["DE", "JP", "NL"],
+      "trusted_device_ids": ["dev-tb-01"]
+    }
+  }
+}

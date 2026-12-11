@@ -1,0 +1,12 @@
+{
+  "81.2.69.0/24": {"country": "GB", "city": "London", "lat": 51.5072, "lon": -0.1276, "tz_offset": 0},
+  "82.14.100.0/24": {"country": "GB", "city": "Manchester", "lat": 53.4808, "lon": -2.2426, "tz_offset": 0},
+  "188.84.12.0/24": {"country": "PT", "city": "Lisbon", "lat": 38.7223, "lon": -9.1393, "tz_offset": 0},
+  "89.102.44.0/24": {"country": "CZ", "city": "Prague", "lat": 50.0755, "lon": 14.4378, "tz_offset": 60},
+  "84.118.30.0/24": {"country": "DE", "city": "Berlin", "lat": 52.52, "lon": 13.405, "tz_offset": 60},
+  "203.0.113.0/24": {"country": "NL", "city": "Amsterdam", "lat": 52.3676, "lon": 4.9041, "tz_offset": 60},
+  "198.51.100.0/24": {"country": "BR", "city": "Sao Paulo", "lat": -23.5505, "lon": -46.6333, "tz_offset": -180},
+  "133.242.0.0/16": {"country": "JP", "city": "Tokyo", "lat": 35.6762, "lon": 139.6503, "tz_offset": 540},
+  "91.219.236.0/24": {"country": "RO", "city": "Bucharest", "lat": 44.4268, "lon": 26.1025, "tz_offset": 120},
+  "10.8.0.0/24": {"country": "GB", "city": "VPN egress", "lat": 51.5072, "lon": -0.1276, "tz_offset": 0}
+}
