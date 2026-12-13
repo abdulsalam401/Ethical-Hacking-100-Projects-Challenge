@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Progress-57%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
+  <img src="https://img.shields.io/badge/Progress-58%20%2F%20100-0ea5e9?style=flat-square" alt="Progress" />
 </p>
 
 <p align="center"><b>Hands-on cybersecurity projects for practical ethical hacking and defensive security learning by <a href="https://salamcs.tech">Abdul Salam</a>.</b></p>
@@ -117,6 +117,7 @@ Each project focuses on real-world cybersecurity disciplines:
 | 55 | **Container Security Scanner** | Cloud & Container Security | Docker image, Kubernetes manifest, and running-container audit; CIS benchmark mapping, escape defenses, HTML report | [Explore](./Project_52_Container_Security_Scanner) |
 | 56 | **Intelligent Alert Correlation Engine** | Detection Engineering & SIEM | Multi-source ingestion, duplicate suppression, entity/time correlation, incident scoring, timelines, ATT&CK mapping, JSON/HTML dashboard | [Explore](./Project_53_Intelligent_Alert_Correlation_Engine) |
 | 57 | **Authentication Anomaly Detection System** | SOC & Detection Engineering | Circular-stats behavioral baselining, brute-force & password-spray detection, impossible travel, risk scoring, ATT&CK mapping, JSON/HTML reports | [Explore](./Project_54_Authentication_Anomaly_Detection_System) |
+| 58 | **Endpoint Process Behavior Analyzer** | SOC & Endpoint Detection | Sysmon ID 1 & Linux auditd ingestion, GUID/PID process-tree reconstruction, 9 behavioral detectors, ATT&CK mapping, JSON/HTML dashboard | [Explore](./Project_55_Endpoint_Process_Behavior_Analyzer) |
 
 ---
 
@@ -170,7 +171,7 @@ Safely study adversary techniques, command-and-control architectures, credential
 
 ### 🔹 Phase 5: Detection Engineering, SIEM & Threat Hunting
 Build proactive defensive capabilities, signature matching, MITRE ATT&CK mapping, and traffic forensics:
-- **Projects**: [22: SIEM Simulator](./Project_22_Log_Analysis_And_SIEM_Simulator) • [38: Auto-Recon Framework](./Project_38_Auto-Recon_Framework) • [40: YARA Rule Engine](./Project_40_YARA_Rule_Engine_Malware_Signature_Scanner) • [41: CVE Exploit Database](./Project_41_CVE_Exploit_Database) • [43: Sigma Rule Engine](./Project_43_Sigma_Rule_Engine) • [44: Threat Hunting Dashboard](./Project_44_Threat_Hunting_Dashboard) • [45: Malware Traffic Analysis](./Project_45_Malware_Traffic_Analysis) • [47: CloudTrail Analyzer](./Project_47_AWS_CloudTrail_Analyzer) • [51: Cloud Security Posture Assessment](./Project_51_Cloud_Security_Posture_Assessment) • [55: Container Security Scanner](./Project_52_Container_Security_Scanner) • [56: Intelligent Alert Correlation Engine](./Project_53_Intelligent_Alert_Correlation_Engine) • [57: Authentication Anomaly Detection System](./Project_54_Authentication_Anomaly_Detection_System)
+- **Projects**: [22: SIEM Simulator](./Project_22_Log_Analysis_And_SIEM_Simulator) • [38: Auto-Recon Framework](./Project_38_Auto-Recon_Framework) • [40: YARA Rule Engine](./Project_40_YARA_Rule_Engine_Malware_Signature_Scanner) • [41: CVE Exploit Database](./Project_41_CVE_Exploit_Database) • [43: Sigma Rule Engine](./Project_43_Sigma_Rule_Engine) • [44: Threat Hunting Dashboard](./Project_44_Threat_Hunting_Dashboard) • [45: Malware Traffic Analysis](./Project_45_Malware_Traffic_Analysis) • [47: CloudTrail Analyzer](./Project_47_AWS_CloudTrail_Analyzer) • [51: Cloud Security Posture Assessment](./Project_51_Cloud_Security_Posture_Assessment) • [55: Container Security Scanner](./Project_52_Container_Security_Scanner) • [56: Intelligent Alert Correlation Engine](./Project_53_Intelligent_Alert_Correlation_Engine) • [57: Authentication Anomaly Detection System](./Project_54_Authentication_Anomaly_Detection_System) • [58: Endpoint Process Behavior Analyzer](./Project_55_Endpoint_Process_Behavior_Analyzer)
 
 ---
 

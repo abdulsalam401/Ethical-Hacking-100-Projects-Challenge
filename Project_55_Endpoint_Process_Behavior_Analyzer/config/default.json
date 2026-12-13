@@ -1,0 +1,80 @@
+{
+  "min_baseline_samples": 10,
+  "chain_min_depth": 3,
+  "suppression_minutes": 15,
+  "office_parents": [
+    "winword.exe",
+    "excel.exe",
+    "powerpnt.exe",
+    "outlook.exe",
+    "acrobat.exe",
+    "acrord32.exe",
+    "soffice.bin",
+    "libreoffice"
+  ],
+  "browser_parents": [
+    "chrome.exe",
+    "msedge.exe",
+    "firefox.exe",
+    "firefox",
+    "brave.exe",
+    "iexplore.exe"
+  ],
+  "shell_and_script_children": [
+    "cmd.exe",
+    "powershell.exe",
+    "pwsh.exe",
+    "pwsh",
+    "wscript.exe",
+    "cscript.exe",
+    "mshta.exe",
+    "rundll32.exe",
+    "regsvr32.exe",
+    "certutil.exe",
+    "bitsadmin.exe",
+    "bash",
+    "sh",
+    "zsh",
+    "dash",
+    "python",
+    "python3",
+    "perl",
+    "curl",
+    "wget"
+  ],
+  "temp_dirs": [
+    "/tmp/",
+    "/var/tmp/",
+    "/dev/shm/",
+    "\\temp\\",
+    "\\appdata\\local\\temp\\",
+    "\\users\\public\\",
+    "\\programdata\\"
+  ],
+  "system_binary_paths": {
+    "svchost.exe": ["c:\\windows\\system32\\"],
+    "lsass.exe": ["c:\\windows\\system32\\"],
+    "csrss.exe": ["c:\\windows\\system32\\"],
+    "services.exe": ["c:\\windows\\system32\\"],
+    "explorer.exe": ["c:\\windows\\"],
+    "sshd": ["/usr/sbin/", "/sbin/"],
+    "sudo": ["/usr/bin/", "/bin/"],
+    "systemd": ["/lib/systemd/", "/usr/lib/systemd/"]
+  },
+  "weights": {
+    "suspicious_parent_child": 30,
+    "powershell_abuse": 35,
+    "script_interpreter_abuse": 25,
+    "lolbin_abuse": 30,
+    "unusual_location": 20,
+    "suspicious_process_chain": 35,
+    "persistence_execution": 30,
+    "privilege_escalation": 35,
+    "masquerading": 40
+  },
+  "severity_bands": {
+    "medium": 25,
+    "high": 50,
+    "critical": 75
+  }
+}

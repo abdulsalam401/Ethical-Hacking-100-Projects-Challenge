@@ -1,0 +1,30 @@
+{
+  "trusted_executables": [
+    "c:\\windows\\system32\\svchost.exe",
+    "c:\\windows\\system32\\lsass.exe",
+    "c:\\windows\\system32\\services.exe",
+    "c:\\windows\\system32\\taskhostw.exe",
+    "c:\\windows\\explorer.exe",
+    "/usr/sbin/sshd",
+    "/usr/bin/sudo",
+    "/usr/lib/systemd/systemd"
+  ],
+  "trusted_parent_child": {
+    "chrome.exe": ["chrome.exe", "crashpad_handler.exe"],
+    "msedge.exe": ["msedge.exe", "msedgewebview2.exe"],
+    "firefox": ["firefox", "plugin-container"],
+    "code.exe": ["powershell.exe", "cmd.exe", "git.exe"],
+    "code": ["bash", "sh", "python3", "git"],
+    "services.exe": ["svchost.exe", "lsass.exe", "spoolsv.exe"],
+    "systemd": ["sshd", "cron", "logrotate", "systemd-journald"],
+    "explorer.exe": ["chrome.exe", "msedge.exe", "code.exe", "winword.exe", "excel.exe"]
+  },
+  "trusted_cmdline_patterns": [
+    "get-service",
+    "get-computerinfo",
+    "ansible-playbook --check",
+    "apt-get update",
+    "logrotate /etc/logrotate.conf"
+  ],
+  "trusted_users": ["svc_monitoring"]
+}
