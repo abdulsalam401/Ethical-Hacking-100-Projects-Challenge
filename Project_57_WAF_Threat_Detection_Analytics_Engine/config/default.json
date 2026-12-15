@@ -1,0 +1,49 @@
+{
+  "window_minutes": 10,
+  "correlation_window_minutes": 60,
+  "min_baseline_samples": 15,
+  "api_burst_min_requests": 20,
+  "api_rate_multiplier": 3.5,
+  "scanner_min_paths": 5,
+  "max_uri_length": 1024,
+  "suppression_minutes": 15,
+  "blocked_score_multiplier": 0.85,
+  "allowed_success_bonus": 10,
+  "sensitive_probe_paths": [
+    "/admin",
+    "/wp-login.php",
+    "/wp-admin",
+    "/.env",
+    "/.git/config",
+    "/phpinfo.php",
+    "/actuator/env",
+    "/backup.zip",
+    "/console",
+    "/phpmyadmin"
+  ],
+  "scanner_user_agents": [
+    "sqlmap",
+    "nikto",
+    "gobuster",
+    "dirbuster",
+    "nuclei",
+    "wfuzz",
+    "masscan"
+  ],
+  "weights": {
+    "sql_injection": 40,
+    "xss": 30,
+    "path_traversal": 35,
+    "remote_file_inclusion": 40,
+    "ssrf": 40,
+    "command_injection": 45,
+    "api_abuse": 25,
+    "scanner_activity": 25,
+    "http_protocol_abuse": 30
+  },
+  "severity_bands": {
+    "medium": 25,
+    "high": 50,
+    "critical": 75
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "trusted_ips": ["10.10.0.5", "192.0.2.10"],
+  "approved_external_domains": [
+    "docs.corp.example",
+    "cdn.corp.example",
+    "status.corp.example"
+  ],
+  "endpoint_exemptions": {
+    "/api/v1/docs/render": ["sql_injection", "xss"],
+    "/blog/comment": ["sql_injection", "xss"],
+    "/api/v1/webhooks/callback": ["remote_file_inclusion"]
+  }
+}
