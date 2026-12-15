@@ -1,0 +1,67 @@
+{
+  "window_minutes": 30,
+  "correlation_window_minutes": 90,
+  "min_baseline_samples": 15,
+  "bulk_collection_min_files": 25,
+  "bulk_collection_baseline_multiplier": 3.0,
+  "staging_min_files": 5,
+  "archive_min_bytes": 5242880,
+  "archive_min_files": 5,
+  "outbound_min_bytes": 10485760,
+  "outbound_baseline_multiplier": 4.0,
+  "usb_min_files": 3,
+  "usb_min_bytes": 2097152,
+  "dns_min_entropy": 3.8,
+  "dns_min_subdomain_len": 30,
+  "suppression_minutes": 30,
+  "staging_dir_patterns": [
+    "\\temp\\",
+    "\\staging\\",
+    "\\users\\public\\",
+    "/tmp/",
+    "/var/tmp/",
+    "/dev/shm/",
+    "/staging/"
+  ],
+  "cloud_storage_domains": [
+    "mega.nz",
+    "drive.google.com",
+    "dropbox.com",
+    "onedrive.live.com",
+    "box.com",
+    "anonfiles.com",
+    "wetransfer.com",
+    "personal-cloud.example"
+  ],
+  "approved_cloud_domains": [
+    "sharepoint.corp.example",
+    "onedrive-corp.example",
+    "s3-corp-dr.example.com"
+  ],
+  "sensitive_labels": [
+    "confidential",
+    "restricted"
+  ],
+  "sensitive_tags": [
+    "pii",
+    "financial",
+    "credentials",
+    "source_code",
+    "payroll"
+  ],
+  "weights": {
+    "bulk_collection": 25,
+    "data_staging": 25,
+    "archive_preparation": 25,
+    "unusual_outbound_transfer": 30,
+    "sensitive_data_movement": 35,
+    "cloud_storage_misuse": 30,
+    "removable_media_copy": 30,
+    "multi_stage_exfiltration": 45
+  },
+  "severity_bands": {
+    "medium": 25,
+    "high": 50,
+    "critical": 75
+  }
+}

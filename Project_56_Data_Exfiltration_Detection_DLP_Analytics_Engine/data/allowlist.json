@@ -1,0 +1,24 @@
+{
+  "authorized_bulk_users": {
+    "svc_backup": {
+      "approved_destinations": ["s3-corp-dr.example.com", "backup-vault.corp.example"],
+      "always_trusted": true
+    },
+    "admin.ops": {
+      "approved_destinations": ["s3-corp-dr.example.com", "sharepoint.corp.example"],
+      "max_approved_bytes": 524288000
+    }
+  },
+  "approved_destinations": [
+    "sharepoint.corp.example",
+    "onedrive-corp.example",
+    "s3-corp-dr.example.com",
+    "backup-vault.corp.example",
+    "updates.corp.example"
+  ],
+  "approved_workspaces": [
+    "/opt/ci/builds/",
+    "c:\\builds\\",
+    "/var/log/journal/"
+  ]
+}
